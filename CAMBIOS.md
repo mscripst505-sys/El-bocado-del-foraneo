@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 1.2.2
+- La barra de avance del modo cocina marca desde el primer paso; texto del botón más corto.
+
 ## 1.2.1
 - El botón del modo cocina se movió arriba de la receta.
 

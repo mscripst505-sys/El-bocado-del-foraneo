@@ -1,6 +1,7 @@
-## El bocado del foráneo 1.2.1
+## El bocado del foráneo 1.2.2
 
-- El botón **Empezar a cocinar (paso a paso)** ahora está arriba en cada receta, para encontrarlo sin bajar.
+- El botón **Empezar a cocinar** (modo paso a paso) ahora está arriba en cada receta, para encontrarlo sin bajar.
+- La barra de avance del modo cocina ya marca bien desde el primer paso.
 
 ### Novedades de 1.2
 

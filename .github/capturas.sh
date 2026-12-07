@@ -17,7 +17,7 @@ tocar 'text="Marcar los básicos del foráneo"' && sleep 4 && foto 2_basicos
 tocar 'content-desc="Recetas"' || tocar 'text="Recetas"'
 sleep 2; foto 3_recetas
 tocar 'text="Ver receta"' && foto 4_receta
-tocar 'text="Empezar a cocinar' && foto 6_modo_cocina
+tocar 'text="Empezar a cocinar"' && foto 6_modo_cocina
 tocar 'text="Siguiente"' && foto 7_modo_cocina_paso2
 tocar 'text="Siguiente"' ; tocar 'text="Siguiente"'; foto 7b_modo_cocina_paso4
 adb shell am start -n com.felipe.bocado/.MainActivity >/dev/null; sleep 3

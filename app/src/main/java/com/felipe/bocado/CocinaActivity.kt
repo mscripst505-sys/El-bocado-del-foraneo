@@ -100,7 +100,7 @@ class CocinaActivity : AppCompatActivity() {
     /** paso == pasos.size es la pantalla final de "¡Buen provecho!" */
     private fun pintar(direccion: Int) {
         val total = receta.pasos.size
-        progreso.setProgressCompat(paso.coerceAtMost(total), true)
+        progreso.setProgressCompat((paso + 1).coerceAtMost(total), true)
         bAnterior.isEnabled = paso > 0
         if (paso >= total) {
             tEmoji.text = receta.emoji
