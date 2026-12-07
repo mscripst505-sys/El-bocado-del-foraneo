@@ -37,7 +37,7 @@ adb shell input keyevent KEYCODE_HOME; sleep 3
 adb shell cmd statusbar expand-notifications; sleep 3
 foto 6c_notificacion
 adb shell cmd statusbar collapse; sleep 2
-adb shell monkey -p com.felipe.bocado -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 3
+adb shell monkey -p com.felipe.bocado -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1; sleep 4
 foto 6d_regreso
 adb shell dumpsys activity services com.felipe.bocado | grep -i "TemporizadorService\|isForeground" | head -5
 tocar 'text="Siguiente"' && foto 7_modo_cocina_paso2

@@ -1,4 +1,9 @@
-## El bocado del foráneo 1.3
+## El bocado del foráneo 1.3.1
+
+- Si sales de la app mientras cocinas y vuelves desde el ícono, regresas al paso donde ibas.
+- En el modo cocina, el botón del temporizador va arriba del tip para que siempre se vea.
+
+### Novedades de 1.3
 
 Para cocinar con más confianza 👩‍🍳
 

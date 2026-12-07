@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 1.3.1
+- Volver desde el ícono regresa a la receta o paso donde ibas; temporizador arriba del tip en el modo cocina.
+
 ## 1.3
 - Señal de "ya está listo" y tip en las 85 recetas; temporizadores en segundo plano con notificación; ingredientes que urge usar.
 
