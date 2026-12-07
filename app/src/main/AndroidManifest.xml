@@ -32,6 +32,10 @@
             android:name=".RecetaActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".CocinaActivity"
+            android:exported="false" />
+
         <receiver
             android:name=".ReceptorInstalacion"
             android:exported="false" />

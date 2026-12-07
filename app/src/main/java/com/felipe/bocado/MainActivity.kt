@@ -36,6 +36,14 @@ class MainActivity : AppCompatActivity() {
 
     private var filtroRecetas = "todas"
     private var textoBusqueda = ""
+    private var busquedaRecetas = ""
+    private var recetaDia: Receta? = null
+    private var alAzar = false
+    private lateinit var cabecera: View
+
+    /** Lo que casi todo foráneo tiene en su cocina */
+    private val basicosForaneo = listOf("huevo", "tortilla_maiz", "frijoles", "arroz", "jitomate", "cebolla", "ajo",
+        "chile_serrano", "queso_fresco", "leche", "azucar", "consome", "limon", "fideo")
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -94,6 +102,11 @@ class MainActivity : AppCompatActivity() {
         secFavoritos.visibility = if (id == R.id.nav_favoritos) View.VISIBLE else View.GONE
         secCompras.visibility = if (id == R.id.nav_compras) View.VISIBLE else View.GONE
         refrescarTodo()
+        listOf(secRefri, secRecetas, secFavoritos, secCompras).firstOrNull { it.visibility == View.VISIBLE }?.let {
+            it.alpha = 0f; it.translationY = 24f
+            it.animate().alpha(1f).translationY(0f).setDuration(200).start()
+        }
+        if (id == R.id.nav_recetas) secRecetas.findViewById<ListView>(R.id.lista).scheduleLayoutAnimation()
     }
 
     private fun refrescarTodo() {
@@ -126,6 +139,7 @@ class MainActivity : AppCompatActivity() {
                 c.text = ing.nombre
                 c.isChecked = ing.id in tengo
                 c.setOnCheckedChangeListener { _, marcado ->
+                    if (marcado) latido(c)
                     despensa.refri = if (marcado) despensa.refri + ing.id else despensa.refri - ing.id
                     actualizarResumenRefri()
                 }
@@ -145,6 +159,18 @@ class MainActivity : AppCompatActivity() {
                 filtrarIngredientes()
             }
         })
+        secRefri.findViewById<View>(R.id.btnBasicosForaneo).setOnClickListener {
+            val nuevos = basicosForaneo.filter { it !in despensa.refri && recetario.ingrediente(it) != null }
+            if (nuevos.isEmpty()) {
+                Toast.makeText(this, "Ya tienes marcados todos los básicos 👍", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+            }
+            despensa.refri = despensa.refri + nuevos
+            nuevos.forEach { id -> chipsIngredientes[id]?.let { c -> c.isChecked = true; latido(c) } }
+            actualizarResumenRefri()
+            Toast.makeText(this, "Marqué ${nuevos.size}: " + nuevos.mapNotNull { recetario.ingrediente(it)?.nombre }.joinToString(", ") +
+                ". Desmarca lo que no tengas.", Toast.LENGTH_LONG).show()
+        }
         secRefri.findViewById<View>(R.id.btnQueCocino).setOnClickListener {
             navegacion.selectedItemId = R.id.nav_recetas
         }
@@ -163,6 +189,14 @@ class MainActivity : AppCompatActivity() {
                 .show()
         }
         actualizarResumenRefri()
+    }
+
+    /** Pequeño rebote al marcar un ingrediente */
+    private fun latido(v: View) {
+        v.animate().cancel()
+        v.scaleX = 0.85f; v.scaleY = 0.85f
+        v.animate().scaleX(1f).scaleY(1f).setDuration(260)
+            .setInterpolator(android.view.animation.OvershootInterpolator(3f)).start()
     }
 
     private fun quitarAcentos(s: String) = java.text.Normalizer.normalize(s, java.text.Normalizer.Form.NFD)
@@ -201,19 +235,74 @@ class MainActivity : AppCompatActivity() {
                 text = nombre
                 isCheckable = true
                 isChecked = clave == filtroRecetas
-                setOnCheckedChangeListener { _, si -> if (si) { filtroRecetas = clave; llenarRecetas() } }
+                setOnCheckedChangeListener { _, si -> if (si) { filtroRecetas = clave; llenarRecetas(animar = true) } }
             }
             filtros.addView(c)
         }
-        secRecetas.findViewById<ListView>(R.id.lista).setOnItemClickListener { _, _, pos, _ ->
-            (adaptadorRecetas.filas.getOrNull(pos) as? Fila.Item)?.let { abrirReceta(it.resultado.receta) }
+        val lista = secRecetas.findViewById<ListView>(R.id.lista)
+        cabecera = layoutInflater.inflate(R.layout.cabecera_recetas, lista, false)
+        lista.addHeaderView(cabecera, null, false)
+        lista.setOnItemClickListener { parent, _, pos, _ ->
+            (parent.getItemAtPosition(pos) as? Fila.Item)?.let { abrirReceta(it.resultado.receta) }
         }
-        secRecetas.findViewById<ListView>(R.id.lista).adapter = adaptadorRecetas
+        lista.adapter = adaptadorRecetas
+
+        cabecera.findViewById<View>(R.id.diaVer).setOnClickListener { recetaDia?.let { abrirReceta(it) } }
+        cabecera.findViewById<View>(R.id.cardDia).setOnClickListener { recetaDia?.let { abrirReceta(it) } }
+        cabecera.findViewById<View>(R.id.diaOtra).setOnClickListener {
+            // Al azar, pero de preferencia algo que ya puedas (o casi puedas) preparar
+            val res = Cocina.clasificar(recetario.recetas, despensa.refri, despensa.basicos(recetario))
+            val buenas = res.filter { it.faltan.isEmpty() }.ifEmpty { res.filter { it.faltan.size <= 1 } }.ifEmpty { res }
+            recetaDia = buenas.map { it.receta }.filter { it != recetaDia }.randomOrNull() ?: recetaDia
+            alAzar = true
+            pintarRecetaDia(animar = true)
+        }
+        recetaDia = recetaDelDia()
+        pintarRecetaDia(animar = false)
+
+        secRecetas.findViewById<EditText>(R.id.buscarReceta).addTextChangedListener(object : TextWatcher {
+            override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
+            override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
+            override fun afterTextChanged(s: Editable?) {
+                busquedaRecetas = quitarAcentos(s?.toString()?.trim()?.lowercase() ?: "")
+                cabecera.findViewById<View>(R.id.cardDia).visibility = if (busquedaRecetas.isEmpty()) View.VISIBLE else View.GONE
+                llenarRecetas()
+            }
+        })
     }
 
-    private fun llenarRecetas() {
+    /** Cambia cada día, igual para todos */
+    private fun recetaDelDia(): Receta? {
+        val dia = System.currentTimeMillis() / 86_400_000L + java.util.TimeZone.getDefault().getOffset(System.currentTimeMillis()) / 86_400_000L
+        val n = recetario.recetas.size
+        return if (n == 0) null else recetario.recetas[((dia * 37) % n).toInt()]
+    }
+
+    private fun pintarRecetaDia(animar: Boolean) {
+        val r = recetaDia ?: return
+        val faltan = Cocina.faltantes(r, despensa.refri, despensa.basicos(recetario))
+        cabecera.findViewById<TextView>(R.id.diaEtiqueta).text = if (alAzar) "🎲 ¿Qué tal esta?" else "⭐ Receta del día"
+        cabecera.findViewById<TextView>(R.id.diaEmoji).text = r.emoji
+        cabecera.findViewById<TextView>(R.id.diaNombre).text = r.nombre
+        cabecera.findViewById<TextView>(R.id.diaDatos).text = "${r.minutos} min · ${r.dificultad} · " +
+            when (faltan.size) { 0 -> "¡tienes todo!"; 1 -> "te falta 1 ingrediente"; else -> "te faltan ${faltan.size}" }
+        if (animar) {
+            val e = cabecera.findViewById<View>(R.id.diaEmoji)
+            e.rotation = -40f; e.scaleX = 0.3f; e.scaleY = 0.3f
+            e.animate().rotation(0f).scaleX(1f).scaleY(1f).setDuration(420)
+                .setInterpolator(android.view.animation.OvershootInterpolator(2f)).start()
+        }
+    }
+
+    private fun coincide(r: Receta, q: String): Boolean {
+        if (q.isEmpty()) return true
+        if (quitarAcentos(r.nombre.lowercase()).contains(q)) return true
+        return r.ingredientes.any { l -> recetario.ingrediente(l.id)?.let { quitarAcentos(it.nombre.lowercase()).contains(q) } == true }
+    }
+
+    private fun llenarRecetas(animar: Boolean = false) {
         val basicos = despensa.basicos(recetario)
-        val lista = recetario.recetas.filter { filtroRecetas == "todas" || it.categoria == filtroRecetas }
+        val lista = recetario.recetas.filter { (filtroRecetas == "todas" || it.categoria == filtroRecetas) && coincide(it, busquedaRecetas) }
         val res = Cocina.clasificar(lista, despensa.refri, basicos)
         val filas = mutableListOf<Fila>()
         val puedo = res.filter { it.faltan.isEmpty() }
@@ -226,13 +315,16 @@ class MainActivity : AppCompatActivity() {
         adaptadorRecetas.notifyDataSetChanged()
         val vacio = secRecetas.findViewById<TextView>(R.id.vacio)
         vacio.visibility = if (filas.isEmpty()) View.VISIBLE else View.GONE
-        vacio.text = "No hay recetas en esta categoría."
+        vacio.text = if (busquedaRecetas.isNotEmpty()) "No encontré recetas con eso.\n\nPrueba con otra palabra o con un ingrediente." else "No hay recetas en esta categoría."
+        if (::cabecera.isInitialized) pintarRecetaDia(animar = false)
+        if (animar) secRecetas.findViewById<ListView>(R.id.lista).scheduleLayoutAnimation()
     }
 
     // ---------- Favoritos ----------
 
     private fun prepararFavoritos() {
         secFavoritos.findViewById<View>(R.id.filtrosScroll).visibility = View.GONE
+        secFavoritos.findViewById<View>(R.id.buscarRecetaCaja).visibility = View.GONE
         val lista = secFavoritos.findViewById<ListView>(R.id.lista)
         lista.adapter = adaptadorFavoritos
         lista.setOnItemClickListener { _, _, pos, _ ->
@@ -329,6 +421,7 @@ class MainActivity : AppCompatActivity() {
                 is Fila.Item -> {
                     val v = convertView ?: layoutInflater.inflate(R.layout.item_receta, parent, false)
                     val r = f.resultado.receta
+                    v.findViewById<TextView>(R.id.recetaEmoji).text = r.emoji
                     v.findViewById<TextView>(R.id.recetaNombre).text = r.nombre
                     v.findViewById<TextView>(R.id.recetaDatos).text =
                         "${Recetario.CATEGORIAS[r.categoria]} · ${r.minutos} min · ${r.dificultad}"

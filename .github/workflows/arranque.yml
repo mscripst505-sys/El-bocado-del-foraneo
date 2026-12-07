@@ -47,12 +47,7 @@ jobs:
             adb logcat -c
             adb shell am start -W -n com.felipe.bocado/.MainActivity
             sleep 25
-            adb exec-out screencap -p > captura_ingles.png || true
-            adb shell cmd locale set-app-locales com.felipe.bocado --locales es || true
-            sleep 6
-            adb exec-out screencap -p > captura_espanol.png || true
-            adb shell cmd locale set-app-locales com.felipe.bocado --locales en || true
-            sleep 4
+            bash .github/capturas.sh
             echo "=========== ERRORES ==========="
             adb logcat -d -b crash || true
             adb logcat -d -s AndroidRuntime:E || true

@@ -25,7 +25,19 @@
             android:padding="16dp">
 
             <TextView
+                android:id="@+id/rEmoji"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/fondo_emoji"
+                android:gravity="center"
+                android:importantForAccessibility="no"
+                android:textSize="52sp" />
+
+            <TextView
                 android:id="@+id/rNombre"
+                android:layout_marginTop="12dp"
+                android:gravity="center_horizontal"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:textSize="26sp"
@@ -33,6 +45,7 @@
 
             <TextView
                 android:id="@+id/rDescripcion"
+                android:gravity="center_horizontal"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
@@ -41,6 +54,7 @@
 
             <TextView
                 android:id="@+id/rDatos"
+                android:gravity="center_horizontal"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
@@ -133,6 +147,16 @@
                 android:textColor="?attr/colorPrimary"
                 android:textSize="20sp"
                 android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/rModoCocina"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:minHeight="56dp"
+                android:text="Modo cocina: paso a paso en grande"
+                android:textSize="16sp"
+                app:icon="@drawable/ic_cocinar" />
 
             <LinearLayout
                 android:id="@+id/rPasos"

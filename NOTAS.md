@@ -1,12 +1,11 @@
-## El bocado del foráneo 1.0
+## El bocado del foráneo 1.1
 
-¡Primera versión! 🍳
+¡Más recetas y una app más viva! 🌮
 
-- **Mi refri:** marca los ingredientes que tienes en tu refri y tu alacena.
-- **¿Qué cocino?:** te muestra las recetas que puedes preparar ya, y las que solo te falta 1 ingrediente.
-- **49 recetas caseras mexicanas** para estufa y licuadora: desayunos, comidas y guisados, cenas y antojitos, postres y bebidas.
-- **Porciones ajustables:** las cantidades se recalculan solas.
-- **Temporizadores** en los pasos que llevan tiempo, y la pantalla se queda encendida mientras cocinas.
-- **Favoritos** y **lista de compras** con lo que te falta.
-- **Funciona sin internet**, sin anuncios y sin cuentas.
-- **Se actualiza desde la app:** cuando haya versión nueva, verás una ventana para actualizar.
+- **85 recetas** (antes 49): huevos divorciados, sopa de lentejas, frijoles charros, albóndigas en chipotle, sopes, enchiladas rojas, chiles rellenos, carlota de limón, champurrado y muchas más.
+- **Cada platillo tiene su ícono** en la lista y en la receta.
+- **Receta del día** arriba de las recetas, y el botón **Otra al azar** para cuando no sabes qué comer (te sugiere algo que ya puedes preparar).
+- **Buscador de recetas:** escribe un platillo o un ingrediente (por ejemplo "pollo").
+- **Modo cocina:** un paso a la vez en letra grande, con su temporizador. Cambia de paso con los botones o deslizando.
+- **Básicos del foráneo:** un botón en Mi refri que marca de golpe lo que casi siempre hay (huevo, tortillas, frijoles, arroz…).
+- Animaciones al marcar ingredientes, al cambiar de sección y al abrir recetas.

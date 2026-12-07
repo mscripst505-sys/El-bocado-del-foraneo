@@ -19,7 +19,8 @@ data class Receta(
     val dificultad: String,
     val descripcion: String,
     val ingredientes: List<Linea>,
-    val pasos: List<Paso>
+    val pasos: List<Paso>,
+    val emoji: String = "🍽️"
 )
 
 class Recetario(val ingredientes: List<Ingrediente>, val recetas: List<Receta>) {
@@ -78,7 +79,8 @@ class Recetario(val ingredientes: List<Ingrediente>, val recetas: List<Receta>) 
                         pasos = (0 until pa.length()).map { j ->
                             val p = pa.getJSONObject(j)
                             Paso(p.getString("t"), if (p.has("min")) p.getInt("min") else null)
-                        }
+                        },
+                        emoji = x.optString("emoji", "🍽️").ifBlank { "🍽️" }
                     )
                 }
             }

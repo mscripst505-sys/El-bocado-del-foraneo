@@ -1,14 +1,7 @@
 package com.felipe.bocado
 
-import android.app.NotificationChannel
-import android.app.NotificationManager
-import android.content.Context
-import android.media.RingtoneManager
-import android.os.Build
 import android.os.Bundle
 import android.os.CountDownTimer
-import android.os.VibrationEffect
-import android.os.Vibrator
 import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
 import android.view.View
@@ -17,8 +10,6 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.button.MaterialButton
@@ -28,7 +19,6 @@ class RecetaActivity : AppCompatActivity() {
 
     companion object {
         const val EXTRA_ID = "id"
-        private const val CANAL = "temporizadores"
     }
 
     private lateinit var receta: Receta
@@ -68,7 +58,19 @@ class RecetaActivity : AppCompatActivity() {
             true
         }
 
+        findViewById<TextView>(R.id.rEmoji).apply {
+            text = receta.emoji
+            scaleX = 0.4f; scaleY = 0.4f; alpha = 0f
+            animate().scaleX(1f).scaleY(1f).alpha(1f).setDuration(380)
+                .setInterpolator(android.view.animation.OvershootInterpolator(2.2f)).start()
+        }
         findViewById<TextView>(R.id.rNombre).text = receta.nombre
+        findViewById<MaterialButton>(R.id.rModoCocina).setOnClickListener {
+            relojes.values.forEach { it.cancel() }
+            relojes.clear()
+            startActivity(android.content.Intent(this, CocinaActivity::class.java)
+                .putExtra(CocinaActivity.EXTRA_ID, receta.id))
+        }
         findViewById<TextView>(R.id.rDescripcion).text = receta.descripcion
         val equipo = receta.equipo.joinToString(" y ") { if (it == "estufa") "estufa" else "licuadora" }
         findViewById<TextView>(R.id.rDatos).text = "⏱ ${receta.minutos} min · ${receta.dificultad}" +
@@ -148,10 +150,7 @@ class RecetaActivity : AppCompatActivity() {
         }
     }
 
-    private fun formato(ms: Long): String {
-        val s = (ms + 999) / 1000
-        return String.format(java.util.Locale.US, "%d:%02d", s / 60, s % 60)
-    }
+    private fun formato(ms: Long) = Alarma.formato(ms)
 
     private fun alternarReloj(i: Int, minutos: Int, boton: MaterialButton) {
         relojes[i]?.let {
@@ -167,36 +166,10 @@ class RecetaActivity : AppCompatActivity() {
             override fun onFinish() {
                 relojes.remove(i)
                 boton.text = "✅ ¡Listo! (paso ${i + 1})"
-                avisarListo(i + 1)
+                Alarma.avisar(this@RecetaActivity, receta.nombre, i + 1)
             }
         }
         relojes[i] = reloj
         reloj.start()
-    }
-
-    /** Suena, vibra y deja una notificación por si estás en otra app */
-    private fun avisarListo(paso: Int) {
-        try {
-            RingtoneManager.getRingtone(this, RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM)
-                ?: RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION))?.play()
-        } catch (e: Exception) { }
-        try {
-            val vib = getSystemService(Context.VIBRATOR_SERVICE) as Vibrator
-            if (Build.VERSION.SDK_INT >= 26) vib.vibrate(VibrationEffect.createWaveform(longArrayOf(0, 400, 200, 400, 200, 400), -1))
-            else @Suppress("DEPRECATION") vib.vibrate(1200)
-        } catch (e: Exception) { }
-        if (Build.VERSION.SDK_INT >= 26) {
-            getSystemService(NotificationManager::class.java).createNotificationChannel(
-                NotificationChannel(CANAL, "Temporizadores de cocina", NotificationManager.IMPORTANCE_HIGH)
-            )
-        }
-        val n = NotificationCompat.Builder(this, CANAL)
-            .setSmallIcon(R.drawable.ic_reloj)
-            .setContentTitle("¡Tiempo! · ${receta.nombre}")
-            .setContentText("Terminó el temporizador del paso $paso.")
-            .setAutoCancel(true)
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
-            .build()
-        try { NotificationManagerCompat.from(this).notify(paso, n) } catch (e: SecurityException) { }
     }
 }

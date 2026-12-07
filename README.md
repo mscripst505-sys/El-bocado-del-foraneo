@@ -17,7 +17,9 @@
 
 - **Mi refri:** marcas lo que tienes (huevo, tortillas, jitomate, frijoles…).
 - **¿Qué cocino?:** te muestra lo que puedes preparar ya, y lo que casi puedes, con el ingrediente que te falta.
-- **49 recetas caseras** para estufa y licuadora: desayunos, comidas y guisados, cenas y antojitos, postres y bebidas.
+- **85 recetas caseras** para estufa y licuadora: desayunos, comidas y guisados, cenas y antojitos, postres y bebidas.
+- **Receta del día**, **al azar** y **buscador** por platillo o ingrediente.
+- **Modo cocina:** un paso a la vez en letra grande, con temporizador.
 - **Porciones ajustables:** de 1 a 12, y las cantidades se recalculan.
 - **Pasos con temporizador** y pantalla siempre encendida mientras cocinas.
 - **Favoritos** y **lista de compras**.

@@ -10,7 +10,8 @@ class RecetarioTest {
     private val recetario = Recetario.deJson(File("src/main/assets/recetario.json").readText())
 
     @Test fun cargaTodo() {
-        assertTrue(recetario.recetas.size >= 40)
+        assertTrue(recetario.recetas.size >= 80)
+        assertTrue(recetario.recetas.all { it.emoji.isNotBlank() })
         assertTrue(recetario.ingredientes.size >= 50)
     }
 

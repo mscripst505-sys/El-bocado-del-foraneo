@@ -1,4 +1,7 @@
 # Historial de cambios
 
+## 1.1
+- 85 recetas (36 nuevas), ícono para cada platillo, receta del día y al azar, buscador de recetas por nombre o ingrediente, modo cocina paso a paso, botón de básicos del foráneo y animaciones.
+
 ## 1.0
 - Primera versión: mi refri, recetas según tus ingredientes, "te falta 1 ingrediente", 49 recetas, porciones ajustables, temporizadores, favoritos, lista de compras y actualizaciones desde la app.

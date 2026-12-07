@@ -86,6 +86,31 @@
    "grupo": "Verduras"
   },
   {
+   "id": "pepino",
+   "nombre": "Pepino",
+   "grupo": "Verduras"
+  },
+  {
+   "id": "ejotes",
+   "nombre": "Ejotes",
+   "grupo": "Verduras"
+  },
+  {
+   "id": "brocoli",
+   "nombre": "Brócoli",
+   "grupo": "Verduras"
+  },
+  {
+   "id": "chicharos",
+   "nombre": "Chícharos",
+   "grupo": "Verduras"
+  },
+  {
+   "id": "repollo",
+   "nombre": "Repollo (col)",
+   "grupo": "Verduras"
+  },
+  {
    "id": "huevo",
    "nombre": "Huevo",
    "grupo": "Carnes y huevo"
@@ -126,6 +151,11 @@
    "grupo": "Carnes y huevo"
   },
   {
+   "id": "tocino",
+   "nombre": "Tocino",
+   "grupo": "Carnes y huevo"
+  },
+  {
    "id": "leche",
    "nombre": "Leche",
    "grupo": "Lácteos"
@@ -153,6 +183,16 @@
   {
    "id": "yogur",
    "nombre": "Yogur natural",
+   "grupo": "Lácteos"
+  },
+  {
+   "id": "leche_condensada",
+   "nombre": "Leche condensada",
+   "grupo": "Lácteos"
+  },
+  {
+   "id": "leche_evaporada",
+   "nombre": "Leche evaporada",
    "grupo": "Lácteos"
   },
   {
@@ -276,6 +316,36 @@
    "grupo": "Despensa"
   },
   {
+   "id": "harina_maiz",
+   "nombre": "Harina de maíz (Maseca)",
+   "grupo": "Despensa"
+  },
+  {
+   "id": "lentejas",
+   "nombre": "Lentejas",
+   "grupo": "Despensa"
+  },
+  {
+   "id": "coditos",
+   "nombre": "Pasta de coditos",
+   "grupo": "Despensa"
+  },
+  {
+   "id": "maizena",
+   "nombre": "Fécula de maíz (Maizena)",
+   "grupo": "Despensa"
+  },
+  {
+   "id": "galletas_maria",
+   "nombre": "Galletas María",
+   "grupo": "Despensa"
+  },
+  {
+   "id": "chile_ancho",
+   "nombre": "Chile ancho",
+   "grupo": "Despensa"
+  },
+  {
    "id": "platano",
    "nombre": "Plátano",
    "grupo": "Frutas"
@@ -298,6 +368,11 @@
   {
    "id": "naranja",
    "nombre": "Naranja",
+   "grupo": "Frutas"
+  },
+  {
+   "id": "pina",
+   "nombre": "Piña",
    "grupo": "Frutas"
   },
   {
@@ -402,7 +477,8 @@
      "t": "Revuelve suavemente hasta que el huevo esté cocido. Sirve con tortillas y frijoles.",
      "min": 3
     }
-   ]
+   ],
+   "emoji": "🍳"
   },
   {
    "id": "huevos_rancheros",
@@ -485,7 +561,8 @@
     {
      "t": "Coloca los huevos sobre las tortillas y báñalos con la salsa."
     }
-   ]
+   ],
+   "emoji": "🍳"
   },
   {
    "id": "chilaquiles_rojos",
@@ -578,7 +655,8 @@
     {
      "t": "Sirve con crema, queso y, si quieres, un huevo estrellado encima."
     }
-   ]
+   ],
+   "emoji": "🌶️"
   },
   {
    "id": "chilaquiles_verdes",
@@ -673,7 +751,8 @@
     {
      "t": "Agrega los totopos, revuelve y sirve con crema, queso y pollo deshebrado si tienes."
     }
-   ]
+   ],
+   "emoji": "🥬"
   },
   {
    "id": "huevo_chorizo",
@@ -728,7 +807,8 @@
      "t": "Revuelve hasta que estén cocidos. Sirve con tortillas.",
      "min": 3
     }
-   ]
+   ],
+   "emoji": "🍳"
   },
   {
    "id": "huevo_jamon",
@@ -783,7 +863,8 @@
      "t": "Revuelve hasta que estén cocidos.",
      "min": 3
     }
-   ]
+   ],
+   "emoji": "🥓"
   },
   {
    "id": "papas_huevo",
@@ -846,7 +927,8 @@
     {
      "t": "Agrega los huevos batidos con sal y revuelve hasta que se cocinen."
     }
-   ]
+   ],
+   "emoji": "🥔"
   },
   {
    "id": "huevos_nopales",
@@ -914,7 +996,8 @@
     {
      "t": "Agrega los huevos batidos con sal y revuelve hasta que se cocinen."
     }
-   ]
+   ],
+   "emoji": "🌵"
   },
   {
    "id": "hot_cakes",
@@ -990,7 +1073,8 @@
      "t": "Voltea y cocina el otro lado. Repite con el resto.",
      "min": 1
     }
-   ]
+   ],
+   "emoji": "🥞"
   },
   {
    "id": "avena_platano",
@@ -1044,7 +1128,8 @@
     {
      "t": "Agrega el azúcar y el plátano en rodajas."
     }
-   ]
+   ],
+   "emoji": "🥣"
   },
   {
    "id": "licuado_platano",
@@ -1095,7 +1180,8 @@
     {
      "t": "Sirve frío."
     }
-   ]
+   ],
+   "emoji": "🍌"
   },
   {
    "id": "arroz_rojo",
@@ -1187,7 +1273,8 @@
      "t": "Apaga y deja reposar tapado antes de servir.",
      "min": 5
     }
-   ]
+   ],
+   "emoji": "🍚"
   },
   {
    "id": "sopa_fideo",
@@ -1275,7 +1362,8 @@
     {
      "t": "Sirve con crema o unas gotas de limón."
     }
-   ]
+   ],
+   "emoji": "🍜"
   },
   {
    "id": "tinga_pollo",
@@ -1359,7 +1447,8 @@
      "t": "Agrega el pollo, mezcla y cocina hasta que espese.",
      "min": 5
     }
-   ]
+   ],
+   "emoji": "🍗"
   },
   {
    "id": "picadillo",
@@ -1439,7 +1528,8 @@
      "t": "Tapa y cocina a fuego bajo hasta que la papa esté suave.",
      "min": 15
     }
-   ]
+   ],
+   "emoji": "🥩"
   },
   {
    "id": "bistec_mexicana",
@@ -1501,7 +1591,8 @@
      "t": "Agrega el jitomate y sal, y cocina a fuego medio hasta que se forme una salsita.",
      "min": 8
     }
-   ]
+   ],
+   "emoji": "🥩"
   },
   {
    "id": "calabacitas_mexicana",
@@ -1578,7 +1669,8 @@
     {
      "t": "Si tienes, agrega queso en cubitos al final."
     }
-   ]
+   ],
+   "emoji": "🥒"
   },
   {
    "id": "pollo_salsa_verde",
@@ -1662,7 +1754,8 @@
      "t": "Agrega el pollo (y la papa) con un poco de caldo y cocina hasta que espese.",
      "min": 10
     }
-   ]
+   ],
+   "emoji": "🍗"
   },
   {
    "id": "caldo_pollo",
@@ -1756,7 +1849,8 @@
     {
      "t": "Sirve con limón y cilantro picado."
     }
-   ]
+   ],
+   "emoji": "🍲"
   },
   {
    "id": "enfrijoladas",
@@ -1831,7 +1925,8 @@
     {
      "t": "Sirve con queso, crema y cebolla picada."
     }
-   ]
+   ],
+   "emoji": "🫘"
   },
   {
    "id": "entomatadas",
@@ -1914,7 +2009,8 @@
     {
      "t": "Sirve con más salsa, crema y queso."
     }
-   ]
+   ],
+   "emoji": "🍅"
   },
   {
    "id": "rajas_crema",
@@ -1988,7 +2084,8 @@
      "t": "Agrega la crema, sal y el queso, y cocina a fuego bajo hasta que se derrita.",
      "min": 3
     }
-   ]
+   ],
+   "emoji": "🫑"
   },
   {
    "id": "papas_chorizo",
@@ -2044,7 +2141,8 @@
      "t": "Agrega las papas, aplástalas un poco y mezcla hasta que se doren.",
      "min": 5
     }
-   ]
+   ],
+   "emoji": "🥔"
   },
   {
    "id": "espagueti_rojo",
@@ -2125,7 +2223,8 @@
     {
      "t": "Agrega el espagueti, mezcla y sirve con queso."
     }
-   ]
+   ],
+   "emoji": "🍝"
   },
   {
    "id": "atun_mexicana",
@@ -2199,7 +2298,8 @@
     {
      "t": "Sirve en tostadas con limón."
     }
-   ]
+   ],
+   "emoji": "🐟"
   },
   {
    "id": "nopales_guisados",
@@ -2264,7 +2364,8 @@
      "t": "Cocina hasta que el jitomate se deshaga. Sirve con queso desmoronado.",
      "min": 5
     }
-   ]
+   ],
+   "emoji": "🌵"
   },
   {
    "id": "quesadillas",
@@ -2318,7 +2419,8 @@
      "t": "Cocina volteando hasta que el queso se derrita.",
      "min": 3
     }
-   ]
+   ],
+   "emoji": "🧀"
   },
   {
    "id": "sincronizadas",
@@ -2365,7 +2467,8 @@
      "t": "Cocina volteando hasta que se dore y el queso se derrita. Corta en triángulos.",
      "min": 4
     }
-   ]
+   ],
+   "emoji": "🫓"
   },
   {
    "id": "molletes",
@@ -2436,7 +2539,8 @@
     {
      "t": "Si tienes, sirve con pico de gallo: jitomate, cebolla y chile picados con sal."
     }
-   ]
+   ],
+   "emoji": "🥖"
   },
   {
    "id": "tostadas_tinga",
@@ -2494,7 +2598,8 @@
     {
      "t": "Pon la tinga encima y termina con lechuga, crema y queso."
     }
-   ]
+   ],
+   "emoji": "🍗"
   },
   {
    "id": "burritos_frijol",
@@ -2550,7 +2655,8 @@
      "t": "Dóralos en el sartén para que el queso se derrita.",
      "min": 2
     }
-   ]
+   ],
+   "emoji": "🌯"
   },
   {
    "id": "enchiladas_verdes",
@@ -2642,7 +2748,8 @@
     {
      "t": "Termina con crema y queso."
     }
-   ]
+   ],
+   "emoji": "🌮"
   },
   {
    "id": "taquitos_dorados",
@@ -2713,7 +2820,8 @@
     {
      "t": "Escúrrelos en servilleta y sirve con lechuga, crema y queso."
     }
-   ]
+   ],
+   "emoji": "🌮"
   },
   {
    "id": "tortas_jamon",
@@ -2783,7 +2891,8 @@
      "t": "Si quieres, caliéntala en el sartén aplastándola un poco.",
      "min": 3
     }
-   ]
+   ],
+   "emoji": "🥪"
   },
   {
    "id": "esquites",
@@ -2847,7 +2956,8 @@
     {
      "t": "Agrega mayonesa, queso, limón y chile al gusto."
     }
-   ]
+   ],
+   "emoji": "🌽"
   },
   {
    "id": "guacamole",
@@ -2910,7 +3020,8 @@
     {
      "t": "Mezcla todo con el jugo del limón y sal."
     }
-   ]
+   ],
+   "emoji": "🥑"
   },
   {
    "id": "salsa_roja",
@@ -2958,7 +3069,8 @@
     {
      "t": "Licúa con la cebolla, el ajo, sal y un poco del agua."
     }
-   ]
+   ],
+   "emoji": "🍅"
   },
   {
    "id": "salsa_verde",
@@ -3011,7 +3123,8 @@
     {
      "t": "Licúa con la cebolla, el ajo, el cilantro y sal."
     }
-   ]
+   ],
+   "emoji": "🫙"
   },
   {
    "id": "hotdogs",
@@ -3071,7 +3184,8 @@
     {
      "t": "Arma con jitomate, cebolla y jalapeño picados, y mayonesa."
     }
-   ]
+   ],
+   "emoji": "🌭"
   },
   {
    "id": "arroz_leche",
@@ -3132,7 +3246,8 @@
     {
      "t": "Agrega la vainilla y sirve con canela en polvo."
     }
-   ]
+   ],
+   "emoji": "🍚"
   },
   {
    "id": "horchata",
@@ -3191,7 +3306,8 @@
     {
      "t": "Sirve con hielo."
     }
-   ]
+   ],
+   "emoji": "🥛"
   },
   {
    "id": "jamaica",
@@ -3232,7 +3348,8 @@
     {
      "t": "Sirve con hielo."
     }
-   ]
+   ],
+   "emoji": "🌺"
   },
   {
    "id": "agua_limon",
@@ -3270,7 +3387,8 @@
     {
      "t": "Sirve con hielo."
     }
-   ]
+   ],
+   "emoji": "🍋"
   },
   {
    "id": "chocolate_caliente",
@@ -3310,7 +3428,8 @@
     {
      "t": "Para la espuma, lícualo unos segundos con cuidado (tapa bien, está caliente)."
     }
-   ]
+   ],
+   "emoji": "☕"
   },
   {
    "id": "cafe_olla",
@@ -3357,7 +3476,8 @@
      "t": "Deja reposar y cuela.",
      "min": 5
     }
-   ]
+   ],
+   "emoji": "☕"
   },
   {
    "id": "licuado_fresa",
@@ -3400,7 +3520,8 @@
     {
      "t": "Licúa todo hasta que esté suave."
     }
-   ]
+   ],
+   "emoji": "🍓"
   },
   {
    "id": "platanos_fritos",
@@ -3452,7 +3573,8 @@
     {
      "t": "Espolvorea azúcar y canela, y sirve con crema."
     }
-   ]
+   ],
+   "emoji": "🍌"
   },
   {
    "id": "fresas_crema",
@@ -3496,7 +3618,8 @@
     {
      "t": "Cubre las fresas con la crema."
     }
-   ]
+   ],
+   "emoji": "🍓"
   },
   {
    "id": "mangonada",
@@ -3535,7 +3658,2367 @@
     {
      "t": "Agrega jugo de limón, sal y chile en polvo si tienes."
     }
-   ]
+   ],
+   "emoji": "🥭"
+  },
+  {
+   "id": "huevos_divorciados",
+   "nombre": "Huevos divorciados",
+   "categoria": "desayuno",
+   "minutos": 25,
+   "porciones": 1,
+   "equipo": [
+    "estufa",
+    "licuadora"
+   ],
+   "dificultad": "Media",
+   "descripcion": "Dos huevos: uno con salsa roja y otro con verde.",
+   "ingredientes": [
+    {
+     "id": "huevo",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "tortilla_maiz",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "tomate_verde",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chile_serrano",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "aceite",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "frijoles",
+     "cant": 0.5,
+     "unidad": "taza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Hierve por separado el jitomate y los tomates verdes, cada uno con un chile.",
+     "min": 10
+    },
+    {
+     "t": "Licúa cada uno con un poco de cebolla y sal: tendrás salsa roja y salsa verde."
+    },
+    {
+     "t": "Fríe cada salsa unos minutos en un poco de aceite.",
+     "min": 4
+    },
+    {
+     "t": "Calienta las tortillas y fríe los huevos estrellados."
+    },
+    {
+     "t": "Pon cada huevo sobre una tortilla: uno con salsa roja y otro con verde. Frijoles en medio."
+    }
+   ],
+   "emoji": "🍳"
+  },
+  {
+   "id": "pan_frances",
+   "nombre": "Pan francés",
+   "categoria": "desayuno",
+   "minutos": 15,
+   "porciones": 1,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Pan de caja dorado con canela. Dulce y rápido.",
+   "ingredientes": [
+    {
+     "id": "pan_caja",
+     "cant": 3.0,
+     "unidad": "rebanada"
+    },
+    {
+     "id": "huevo",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "leche",
+     "cant": 0.25,
+     "unidad": "taza"
+    },
+    {
+     "id": "canela",
+     "unidad": "una pizca"
+    },
+    {
+     "id": "mantequilla",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "azucar",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "platano",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Bate el huevo con la leche y la canela en un plato hondo."
+    },
+    {
+     "t": "Calienta la mantequilla en un sartén a fuego medio."
+    },
+    {
+     "t": "Pasa cada rebanada por la mezcla, por los dos lados."
+    },
+    {
+     "t": "Dóralas volteándolas a la mitad.",
+     "min": 3
+    },
+    {
+     "t": "Espolvorea azúcar (y acompaña con plátano)."
+    }
+   ],
+   "emoji": "🍞"
+  },
+  {
+   "id": "omelette_champinones",
+   "nombre": "Omelette de champiñones y queso",
+   "categoria": "desayuno",
+   "minutos": 15,
+   "porciones": 1,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Huevo esponjoso relleno.",
+   "ingredientes": [
+    {
+     "id": "huevo",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "champinones",
+     "cant": 0.5,
+     "unidad": "taza"
+    },
+    {
+     "id": "queso_derretir",
+     "cant": 40.0,
+     "unidad": "g"
+    },
+    {
+     "id": "mantequilla",
+     "cant": 1.0,
+     "unidad": "cdita"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "jamon",
+     "cant": 1.0,
+     "unidad": "rebanada",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Fríe los champiñones rebanados en la mantequilla y sácalos.",
+     "min": 4
+    },
+    {
+     "t": "Bate los huevos con sal y viértelos en el sartén a fuego bajo."
+    },
+    {
+     "t": "Deja que cuaje sin mover.",
+     "min": 3
+    },
+    {
+     "t": "Pon los champiñones y el queso en una mitad."
+    },
+    {
+     "t": "Dobla el omelette y deja que el queso se derrita.",
+     "min": 1
+    }
+   ],
+   "emoji": "🍄"
+  },
+  {
+   "id": "huevo_salsa_verde",
+   "nombre": "Huevos en salsa verde",
+   "categoria": "desayuno",
+   "minutos": 20,
+   "porciones": 1,
+   "equipo": [
+    "estufa",
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Huevo cocido en salsa de tomate verde.",
+   "ingredientes": [
+    {
+     "id": "huevo",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "tomate_verde",
+     "cant": 3.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chile_serrano",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "tortilla_maiz",
+     "cant": 3.0,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Hierve los tomates y el chile.",
+     "min": 8
+    },
+    {
+     "t": "Licúalos con la cebolla, el ajo y sal."
+    },
+    {
+     "t": "Fríe la salsa en el aceite.",
+     "min": 4
+    },
+    {
+     "t": "Abre los huevos sobre la salsa, tapa la olla."
+    },
+    {
+     "t": "Cocina a fuego bajo hasta que cuajen.",
+     "min": 5
+    }
+   ],
+   "emoji": "🍳"
+  },
+  {
+   "id": "burritos_huevo",
+   "nombre": "Burritos de huevo con frijol",
+   "categoria": "desayuno",
+   "minutos": 15,
+   "porciones": 1,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Para llevar a la escuela.",
+   "ingredientes": [
+    {
+     "id": "tortilla_harina",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "huevo",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "frijoles",
+     "cant": 0.5,
+     "unidad": "taza"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cdita"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "queso_derretir",
+     "cant": 30.0,
+     "unidad": "g",
+     "opcional": true
+    },
+    {
+     "id": "chorizo",
+     "cant": 40.0,
+     "unidad": "g",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Revuelve los huevos con sal (y chorizo, si tienes).",
+     "min": 3
+    },
+    {
+     "t": "Calienta los frijoles machacados."
+    },
+    {
+     "t": "Calienta las tortillas."
+    },
+    {
+     "t": "Unta frijoles, agrega el huevo y el queso, y enrolla."
+    }
+   ],
+   "emoji": "🌯"
+  },
+  {
+   "id": "licuado_avena_manzana",
+   "nombre": "Licuado de avena y manzana",
+   "categoria": "desayuno",
+   "minutos": 5,
+   "porciones": 1,
+   "equipo": [
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Llena bastante para empezar el día.",
+   "ingredientes": [
+    {
+     "id": "avena",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "manzana",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "leche",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "azucar",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "canela",
+     "unidad": "una pizca",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Lava la manzana, quítale el corazón y pártela en trozos."
+    },
+    {
+     "t": "Licúa todo hasta que quede suave."
+    }
+   ],
+   "emoji": "🍎"
+  },
+  {
+   "id": "atole_vainilla",
+   "nombre": "Atole de vainilla",
+   "categoria": "desayuno",
+   "minutos": 15,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Calientito para las mañanas frías.",
+   "ingredientes": [
+    {
+     "id": "leche",
+     "cant": 2.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "maizena",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "azucar",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "canela",
+     "cant": 1.0,
+     "unidad": "raja"
+    },
+    {
+     "id": "vainilla",
+     "cant": 1.0,
+     "unidad": "cdita",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Disuelve la Maizena en media taza de leche fría."
+    },
+    {
+     "t": "Calienta el resto de la leche con la canela y el azúcar."
+    },
+    {
+     "t": "Cuando empiece a hervir, agrega la Maizena disuelta sin dejar de mover."
+    },
+    {
+     "t": "Cocina a fuego bajo moviendo hasta que espese. Agrega la vainilla.",
+     "min": 5
+    }
+   ],
+   "emoji": "🥛"
+  },
+  {
+   "id": "sopa_lentejas",
+   "nombre": "Sopa de lentejas",
+   "categoria": "comida",
+   "minutos": 45,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Nutritiva, barata y rinde para varios días.",
+   "ingredientes": [
+    {
+     "id": "lentejas",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "zanahoria",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "agua",
+     "cant": 5.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "tocino",
+     "cant": 2.0,
+     "unidad": "rebanada",
+     "opcional": true
+    },
+    {
+     "id": "platano",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Enjuaga las lentejas."
+    },
+    {
+     "t": "Fríe la cebolla, el ajo (y el tocino picado) en el aceite.",
+     "min": 3
+    },
+    {
+     "t": "Agrega el jitomate picado y cocina un minuto."
+    },
+    {
+     "t": "Agrega las lentejas, la zanahoria en cubos, el agua y sal."
+    },
+    {
+     "t": "Cocina tapado a fuego bajo hasta que las lentejas estén suaves.",
+     "min": 35
+    },
+    {
+     "t": "En algunas casas se sirve con plátano en rodajas."
+    }
+   ],
+   "emoji": "🍲"
+  },
+  {
+   "id": "sopa_coditos",
+   "nombre": "Sopa de coditos",
+   "categoria": "comida",
+   "minutos": 25,
+   "porciones": 2,
+   "equipo": [
+    "estufa",
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Como la sopa de fideo, pero con coditos.",
+   "ingredientes": [
+    {
+     "id": "coditos",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "consome",
+     "cant": 2.0,
+     "unidad": "cdita"
+    },
+    {
+     "id": "agua",
+     "cant": 4.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Dora los coditos en el aceite moviendo sin parar.",
+     "min": 4
+    },
+    {
+     "t": "Licúa el jitomate, la cebolla y el ajo con 1 taza de agua."
+    },
+    {
+     "t": "Cuela lo licuado sobre los coditos."
+    },
+    {
+     "t": "Agrega el resto del agua y el consomé."
+    },
+    {
+     "t": "Cocina hasta que la pasta esté suave.",
+     "min": 12
+    }
+   ],
+   "emoji": "🍜"
+  },
+  {
+   "id": "ensalada_coditos",
+   "nombre": "Ensalada de coditos",
+   "categoria": "comida",
+   "minutos": 20,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Fría, para fiestas o para llevar.",
+   "ingredientes": [
+    {
+     "id": "coditos",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "jamon",
+     "cant": 3.0,
+     "unidad": "rebanada"
+    },
+    {
+     "id": "mayonesa",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "crema",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "elote",
+     "cant": 0.5,
+     "unidad": "taza",
+     "opcional": true
+    },
+    {
+     "id": "queso_derretir",
+     "cant": 50.0,
+     "unidad": "g",
+     "opcional": true
+    },
+    {
+     "id": "chile_jalapeno",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Cuece los coditos en agua con sal, escúrrelos y deja que se enfríen.",
+     "min": 10
+    },
+    {
+     "t": "Pica el jamón (y el queso) en cuadritos."
+    },
+    {
+     "t": "Mezcla todo con la mayonesa, la crema y el elote."
+    },
+    {
+     "t": "Refrigera un rato antes de servir."
+    }
+   ],
+   "emoji": "🥗"
+  },
+  {
+   "id": "frijoles_charros",
+   "nombre": "Frijoles charros",
+   "categoria": "comida",
+   "minutos": 30,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Frijoles en caldo con tocino, salchicha y chorizo.",
+   "ingredientes": [
+    {
+     "id": "frijoles",
+     "cant": 2.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "tocino",
+     "cant": 2.0,
+     "unidad": "rebanada"
+    },
+    {
+     "id": "salchicha",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chile_serrano",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cilantro",
+     "cant": 2.0,
+     "unidad": "ramita"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "chorizo",
+     "cant": 50.0,
+     "unidad": "g",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Pica el tocino, la salchicha, el jitomate, la cebolla y el chile."
+    },
+    {
+     "t": "Fríe el tocino (y el chorizo) en una olla.",
+     "min": 5
+    },
+    {
+     "t": "Agrega la salchicha, la cebolla y el chile, y cocina 2 minutos."
+    },
+    {
+     "t": "Agrega el jitomate y luego los frijoles con su caldo."
+    },
+    {
+     "t": "Deja hervir a fuego bajo. Al final agrega cilantro picado.",
+     "min": 15
+    }
+   ],
+   "emoji": "🫘"
+  },
+  {
+   "id": "frijoles_refritos",
+   "nombre": "Frijoles refritos",
+   "categoria": "comida",
+   "minutos": 15,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Para acompañar todo.",
+   "ingredientes": [
+    {
+     "id": "frijoles",
+     "cant": 2.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "aceite",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "queso_fresco",
+     "cant": 30.0,
+     "unidad": "g",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Fríe la cebolla picada en el aceite.",
+     "min": 3
+    },
+    {
+     "t": "Agrega los frijoles con un poco de su caldo."
+    },
+    {
+     "t": "Machácalos con un machacador o tenedor mientras se cocinan, hasta que espesen.",
+     "min": 8
+    },
+    {
+     "t": "Sirve con queso desmoronado."
+    }
+   ],
+   "emoji": "🫘"
+  },
+  {
+   "id": "arroz_blanco",
+   "nombre": "Arroz blanco",
+   "categoria": "comida",
+   "minutos": 30,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Esponjoso, con elote o verduras.",
+   "ingredientes": [
+    {
+     "id": "arroz",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "agua",
+     "cant": 2.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "aceite",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "elote",
+     "cant": 0.25,
+     "unidad": "taza",
+     "opcional": true
+    },
+    {
+     "id": "chicharos",
+     "cant": 0.25,
+     "unidad": "taza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Enjuaga el arroz y escúrrelo."
+    },
+    {
+     "t": "Fríelo en el aceite moviendo, sin que se dore mucho.",
+     "min": 5
+    },
+    {
+     "t": "Agrega la cebolla y el ajo en trozos, el agua, sal y las verduras."
+    },
+    {
+     "t": "Cuando hierva, baja el fuego al mínimo y tapa."
+    },
+    {
+     "t": "Cocina sin destapar.",
+     "min": 18
+    },
+    {
+     "t": "Apaga y deja reposar tapado.",
+     "min": 5
+    }
+   ],
+   "emoji": "🍚"
+  },
+  {
+   "id": "bistec_encebollado",
+   "nombre": "Bistec encebollado",
+   "categoria": "comida",
+   "minutos": 20,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Bistec jugoso con mucha cebolla.",
+   "ingredientes": [
+    {
+     "id": "bistec",
+     "cant": 300.0,
+     "unidad": "g"
+    },
+    {
+     "id": "cebolla",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "pimienta",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Sazona los bisteces con sal, pimienta y ajo picado."
+    },
+    {
+     "t": "Fríelos en el aceite a fuego alto por cada lado y sácalos.",
+     "min": 3
+    },
+    {
+     "t": "En el mismo sartén, cocina la cebolla en rodajas hasta que se dore.",
+     "min": 6
+    },
+    {
+     "t": "Regresa la carne y mezcla con la cebolla.",
+     "min": 2
+    }
+   ],
+   "emoji": "🧅"
+  },
+  {
+   "id": "pollo_mexicana",
+   "nombre": "Pollo a la mexicana",
+   "categoria": "comida",
+   "minutos": 25,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Como el bistec a la mexicana, pero con pollo.",
+   "ingredientes": [
+    {
+     "id": "pollo",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.5,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chile_serrano",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Corta la pechuga en tiras o cubos."
+    },
+    {
+     "t": "Fríela en el aceite hasta que se dore.",
+     "min": 8
+    },
+    {
+     "t": "Agrega la cebolla y el chile picados."
+    },
+    {
+     "t": "Agrega el jitomate y sal, y cocina hasta que se forme una salsita.",
+     "min": 8
+    }
+   ],
+   "emoji": "🍗"
+  },
+  {
+   "id": "ejotes_huevo",
+   "nombre": "Ejotes con huevo",
+   "categoria": "comida",
+   "minutos": 20,
+   "porciones": 1,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Verdura con proteína, barato.",
+   "ingredientes": [
+    {
+     "id": "ejotes",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "huevo",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 0.5,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Corta los ejotes en trozos."
+    },
+    {
+     "t": "Hiérvelos en agua con sal y escúrrelos.",
+     "min": 8
+    },
+    {
+     "t": "Fríe la cebolla y el jitomate picados.",
+     "min": 2
+    },
+    {
+     "t": "Agrega los ejotes y los huevos batidos con sal."
+    },
+    {
+     "t": "Revuelve hasta que el huevo se cocine.",
+     "min": 3
+    }
+   ],
+   "emoji": "🫛"
+  },
+  {
+   "id": "tortitas_papa",
+   "nombre": "Tortitas de papa",
+   "categoria": "comida",
+   "minutos": 35,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Media",
+   "descripcion": "Doraditas por fuera, suaves por dentro.",
+   "ingredientes": [
+    {
+     "id": "papa",
+     "cant": 3.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "queso_fresco",
+     "cant": 80.0,
+     "unidad": "g"
+    },
+    {
+     "id": "huevo",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "harina",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "aceite",
+     "cant": 0.33,
+     "unidad": "taza"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Cuece las papas, pélalas y aplástalas.",
+     "min": 15
+    },
+    {
+     "t": "Mezcla el puré con el queso desmoronado, el huevo, la harina y sal."
+    },
+    {
+     "t": "Forma tortitas con las manos."
+    },
+    {
+     "t": "Fríelas en el aceite caliente, volteándolas, hasta que se doren.",
+     "min": 6
+    },
+    {
+     "t": "Escúrrelas en servilleta. Van bien con salsa verde o con lechuga."
+    }
+   ],
+   "emoji": "🥔"
+  },
+  {
+   "id": "albondigas_chipotle",
+   "nombre": "Albóndigas en chipotle",
+   "categoria": "comida",
+   "minutos": 50,
+   "porciones": 3,
+   "equipo": [
+    "estufa",
+    "licuadora"
+   ],
+   "dificultad": "Media",
+   "descripcion": "Clásico de comida corrida.",
+   "ingredientes": [
+    {
+     "id": "carne_molida",
+     "cant": 400.0,
+     "unidad": "g"
+    },
+    {
+     "id": "huevo",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "arroz",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "jitomate",
+     "cant": 3.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chipotle",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.5,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "pimienta",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Mezcla la carne con el huevo, el arroz crudo, sal y pimienta."
+    },
+    {
+     "t": "Forma bolitas del tamaño de una nuez grande."
+    },
+    {
+     "t": "Licúa los jitomates, los chipotles, la cebolla y el ajo con 2 tazas de agua."
+    },
+    {
+     "t": "Fríe la salsa en el aceite en una olla.",
+     "min": 5
+    },
+    {
+     "t": "Cuando hierva, agrega las albóndigas con cuidado."
+    },
+    {
+     "t": "Tapa y cocina a fuego bajo hasta que estén cocidas.",
+     "min": 30
+    }
+   ],
+   "emoji": "🧆"
+  },
+  {
+   "id": "sopa_verduras",
+   "nombre": "Sopa de verduras",
+   "categoria": "comida",
+   "minutos": 35,
+   "porciones": 2,
+   "equipo": [
+    "estufa",
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Ligera, para cuando quieres algo sano.",
+   "ingredientes": [
+    {
+     "id": "zanahoria",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "papa",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "calabacita",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "consome",
+     "cant": 2.0,
+     "unidad": "cdita"
+    },
+    {
+     "id": "agua",
+     "cant": 4.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "ejotes",
+     "cant": 0.5,
+     "unidad": "taza",
+     "opcional": true
+    },
+    {
+     "id": "chicharos",
+     "cant": 0.25,
+     "unidad": "taza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Pica todas las verduras en cubos."
+    },
+    {
+     "t": "Licúa el jitomate con la cebolla, el ajo y 1 taza de agua."
+    },
+    {
+     "t": "Fríe lo licuado en el aceite.",
+     "min": 4
+    },
+    {
+     "t": "Agrega el resto del agua, el consomé, la zanahoria y la papa."
+    },
+    {
+     "t": "Cocina tapado.",
+     "min": 12
+    },
+    {
+     "t": "Agrega la calabacita y las demás verduras y cocina hasta que todo esté suave.",
+     "min": 8
+    }
+   ],
+   "emoji": "🥕"
+  },
+  {
+   "id": "pollo_verduras",
+   "nombre": "Pollo con verduras salteadas",
+   "categoria": "comida",
+   "minutos": 25,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Rápido y con mucho color.",
+   "ingredientes": [
+    {
+     "id": "pollo",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "brocoli",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "zanahoria",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.5,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "aceite",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "pimienta",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "calabacita",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Corta el pollo en tiras y las verduras en trozos delgados."
+    },
+    {
+     "t": "Dora el pollo en el aceite con sal y pimienta, y sácalo.",
+     "min": 8
+    },
+    {
+     "t": "En el mismo sartén, saltea la cebolla, el ajo, la zanahoria y el brócoli a fuego alto.",
+     "min": 6
+    },
+    {
+     "t": "Regresa el pollo, mezcla y sirve.",
+     "min": 3
+    }
+   ],
+   "emoji": "🥦"
+  },
+  {
+   "id": "chiles_rellenos",
+   "nombre": "Chiles rellenos de queso",
+   "categoria": "comida",
+   "minutos": 50,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Difícil",
+   "descripcion": "Para cuando tengas tiempo de lucirte.",
+   "ingredientes": [
+    {
+     "id": "chile_poblano",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "queso_derretir",
+     "cant": 120.0,
+     "unidad": "g"
+    },
+    {
+     "id": "huevo",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "harina",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "aceite",
+     "cant": 0.5,
+     "unidad": "taza"
+    },
+    {
+     "id": "jitomate",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Asa los chiles en la flama hasta que la piel esté negra.",
+     "min": 8
+    },
+    {
+     "t": "Mételos en una bolsa cerrada para que suden; luego pélalos y quítales las semillas con una rajita.",
+     "min": 10
+    },
+    {
+     "t": "Rellénalos de queso."
+    },
+    {
+     "t": "Bate las claras a punto de turrón y agrega las yemas."
+    },
+    {
+     "t": "Pasa los chiles por harina y luego por el huevo."
+    },
+    {
+     "t": "Fríelos en aceite caliente hasta que se doren.",
+     "min": 6
+    },
+    {
+     "t": "Sirve con una salsa de jitomate licuado con cebolla y ajo, hervida 5 minutos."
+    }
+   ],
+   "emoji": "🫑"
+  },
+  {
+   "id": "sopes",
+   "nombre": "Sopes",
+   "categoria": "cena",
+   "minutos": 40,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Media",
+   "descripcion": "Masa gruesa con frijoles, crema y queso.",
+   "ingredientes": [
+    {
+     "id": "harina_maiz",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "agua",
+     "cant": 0.75,
+     "unidad": "taza"
+    },
+    {
+     "id": "frijoles",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "queso_fresco",
+     "cant": 50.0,
+     "unidad": "g"
+    },
+    {
+     "id": "crema",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "aceite",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "una pizca"
+    },
+    {
+     "id": "lechuga",
+     "cant": 2.0,
+     "unidad": "hoja",
+     "opcional": true
+    },
+    {
+     "id": "pollo",
+     "cant": 0.5,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Mezcla la harina de maíz con el agua y la sal hasta tener una masa suave que no se pegue."
+    },
+    {
+     "t": "Forma bolitas y aplánalas en círculos gruesos (como de medio dedo)."
+    },
+    {
+     "t": "Cocínalas en el sartén o comal, volteándolas.",
+     "min": 6
+    },
+    {
+     "t": "Todavía calientes, pellizca la orilla para hacer un borde."
+    },
+    {
+     "t": "Dóralas con un poco de aceite.",
+     "min": 2
+    },
+    {
+     "t": "Úntales frijoles y agrega lechuga, crema, queso y salsa."
+    }
+   ],
+   "emoji": "🫓"
+  },
+  {
+   "id": "tacos_papa",
+   "nombre": "Tacos dorados de papa",
+   "categoria": "cena",
+   "minutos": 35,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Media",
+   "descripcion": "Taquitos crujientes rellenos de puré de papa.",
+   "ingredientes": [
+    {
+     "id": "papa",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "tortilla_maiz",
+     "cant": 8.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "aceite",
+     "cant": 0.5,
+     "unidad": "taza"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "queso_fresco",
+     "cant": 40.0,
+     "unidad": "g",
+     "opcional": true
+    },
+    {
+     "id": "crema",
+     "cant": 2.0,
+     "unidad": "cda",
+     "opcional": true
+    },
+    {
+     "id": "lechuga",
+     "cant": 2.0,
+     "unidad": "hoja",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Cuece las papas, pélalas y hazlas puré con sal.",
+     "min": 15
+    },
+    {
+     "t": "Calienta las tortillas para que no se rompan.",
+     "min": 1
+    },
+    {
+     "t": "Rellena cada tortilla con puré y enróllala."
+    },
+    {
+     "t": "Fríelos en aceite caliente hasta que estén dorados.",
+     "min": 6
+    },
+    {
+     "t": "Sirve con lechuga, crema, queso y salsa."
+    }
+   ],
+   "emoji": "🌮"
+  },
+  {
+   "id": "tostadas_frijol",
+   "nombre": "Tostadas de frijol y queso",
+   "categoria": "cena",
+   "minutos": 10,
+   "porciones": 1,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Cena rápida y barata.",
+   "ingredientes": [
+    {
+     "id": "tostadas",
+     "cant": 3.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "frijoles",
+     "cant": 0.5,
+     "unidad": "taza"
+    },
+    {
+     "id": "queso_fresco",
+     "cant": 40.0,
+     "unidad": "g"
+    },
+    {
+     "id": "lechuga",
+     "cant": 1.0,
+     "unidad": "hoja",
+     "opcional": true
+    },
+    {
+     "id": "crema",
+     "cant": 2.0,
+     "unidad": "cda",
+     "opcional": true
+    },
+    {
+     "id": "aguacate",
+     "cant": 0.5,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Calienta los frijoles machacados."
+    },
+    {
+     "t": "Úntalos en las tostadas."
+    },
+    {
+     "t": "Agrega lechuga, crema, queso y aguacate."
+    }
+   ],
+   "emoji": "🫘"
+  },
+  {
+   "id": "nachos",
+   "nombre": "Nachos",
+   "categoria": "cena",
+   "minutos": 10,
+   "porciones": 1,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Para ver una película o un partido.",
+   "ingredientes": [
+    {
+     "id": "totopos",
+     "cant": 2.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "queso_derretir",
+     "cant": 80.0,
+     "unidad": "g"
+    },
+    {
+     "id": "frijoles",
+     "cant": 0.5,
+     "unidad": "taza"
+    },
+    {
+     "id": "chile_jalapeno",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    },
+    {
+     "id": "crema",
+     "cant": 2.0,
+     "unidad": "cda",
+     "opcional": true
+    },
+    {
+     "id": "jitomate",
+     "cant": 0.5,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Calienta los frijoles."
+    },
+    {
+     "t": "Derrite el queso en un sartén a fuego bajo con un chorrito de leche o agua, moviendo."
+    },
+    {
+     "t": "Pon los totopos en un plato y cúbrelos con los frijoles y el queso."
+    },
+    {
+     "t": "Agrega jalapeños, jitomate picado y crema."
+    }
+   ],
+   "emoji": "🧀"
+  },
+  {
+   "id": "enchiladas_rojas",
+   "nombre": "Enchiladas rojas",
+   "categoria": "cena",
+   "minutos": 35,
+   "porciones": 1,
+   "equipo": [
+    "estufa",
+    "licuadora"
+   ],
+   "dificultad": "Media",
+   "descripcion": "Con salsa de chile guajillo y ancho.",
+   "ingredientes": [
+    {
+     "id": "tortilla_maiz",
+     "cant": 4.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chile_guajillo",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chile_ancho",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "ajo",
+     "cant": 1.0,
+     "unidad": "diente"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "queso_fresco",
+     "cant": 60.0,
+     "unidad": "g"
+    },
+    {
+     "id": "aceite",
+     "cant": 3.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "lechuga",
+     "cant": 2.0,
+     "unidad": "hoja",
+     "opcional": true
+    },
+    {
+     "id": "papa",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    },
+    {
+     "id": "zanahoria",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Quita las semillas a los chiles."
+    },
+    {
+     "t": "Remójalos en agua caliente hasta que se ablanden.",
+     "min": 10
+    },
+    {
+     "t": "Licúalos con el ajo, la cebolla, sal y un poco del agua."
+    },
+    {
+     "t": "Fríe la salsa en una cucharada de aceite.",
+     "min": 5
+    },
+    {
+     "t": "Pasa cada tortilla por la salsa y luego por aceite caliente unos segundos."
+    },
+    {
+     "t": "Rellénalas de queso y dóblalas."
+    },
+    {
+     "t": "Si quieres, acompaña con papa y zanahoria cocidas y doradas en el mismo sartén."
+    }
+   ],
+   "emoji": "🌶️"
+  },
+  {
+   "id": "pico_gallo",
+   "nombre": "Pico de gallo",
+   "categoria": "cena",
+   "minutos": 10,
+   "porciones": 2,
+   "equipo": [],
+   "dificultad": "Fácil",
+   "descripcion": "Fresco, para tacos y tostadas.",
+   "ingredientes": [
+    {
+     "id": "jitomate",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.25,
+     "unidad": "pieza"
+    },
+    {
+     "id": "chile_serrano",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cilantro",
+     "cant": 3.0,
+     "unidad": "ramita"
+    },
+    {
+     "id": "limon",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Pica todo en cuadritos pequeños."
+    },
+    {
+     "t": "Mezcla con el jugo de limón y sal."
+    }
+   ],
+   "emoji": "🍅"
+  },
+  {
+   "id": "pepinos_chile",
+   "nombre": "Pepinos con limón y chile",
+   "categoria": "cena",
+   "minutos": 5,
+   "porciones": 1,
+   "equipo": [],
+   "dificultad": "Fácil",
+   "descripcion": "Botana fresca y ligera.",
+   "ingredientes": [
+    {
+     "id": "pepino",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "limon",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "sal",
+     "unidad": "una pizca"
+    },
+    {
+     "id": "chile_serrano",
+     "unidad": "al gusto",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Pela y corta el pepino en rodajas o bastones."
+    },
+    {
+     "t": "Agrega limón, sal y chile en polvo."
+    }
+   ],
+   "emoji": "🥒"
+  },
+  {
+   "id": "tacos_bistec",
+   "nombre": "Tacos de bistec",
+   "categoria": "cena",
+   "minutos": 20,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Como los de la esquina.",
+   "ingredientes": [
+    {
+     "id": "bistec",
+     "cant": 250.0,
+     "unidad": "g"
+    },
+    {
+     "id": "tortilla_maiz",
+     "cant": 8.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cebolla",
+     "cant": 0.5,
+     "unidad": "pieza"
+    },
+    {
+     "id": "cilantro",
+     "cant": 3.0,
+     "unidad": "ramita"
+    },
+    {
+     "id": "aceite",
+     "cant": 1.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "sal",
+     "unidad": "al gusto"
+    },
+    {
+     "id": "limon",
+     "cant": 1.0,
+     "unidad": "pieza",
+     "opcional": true
+    },
+    {
+     "id": "aguacate",
+     "cant": 0.5,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Corta el bistec en cuadritos pequeños."
+    },
+    {
+     "t": "Fríelo a fuego alto con sal hasta que se dore.",
+     "min": 8
+    },
+    {
+     "t": "Calienta las tortillas."
+    },
+    {
+     "t": "Sirve la carne en las tortillas con cebolla y cilantro picados, limón y salsa."
+    }
+   ],
+   "emoji": "🌮"
+  },
+  {
+   "id": "carlota_limon",
+   "nombre": "Carlota de limón",
+   "categoria": "postre",
+   "minutos": 20,
+   "porciones": 4,
+   "equipo": [
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Postre frío sin horno.",
+   "ingredientes": [
+    {
+     "id": "galletas_maria",
+     "cant": 1.0,
+     "unidad": "paquete"
+    },
+    {
+     "id": "leche_condensada",
+     "cant": 1.0,
+     "unidad": "lata"
+    },
+    {
+     "id": "leche_evaporada",
+     "cant": 1.0,
+     "unidad": "lata"
+    },
+    {
+     "id": "limon",
+     "cant": 4.0,
+     "unidad": "pieza"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Licúa la leche condensada con la evaporada."
+    },
+    {
+     "t": "Con la licuadora encendida, agrega poco a poco el jugo de los limones: verás que espesa."
+    },
+    {
+     "t": "En un recipiente, pon una capa de galletas y una de crema; repite hasta terminar con crema."
+    },
+    {
+     "t": "Refrigera al menos 3 horas."
+    }
+   ],
+   "emoji": "🍋"
+  },
+  {
+   "id": "champurrado",
+   "nombre": "Champurrado",
+   "categoria": "postre",
+   "minutos": 20,
+   "porciones": 2,
+   "equipo": [
+    "estufa"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Atole de chocolate espeso.",
+   "ingredientes": [
+    {
+     "id": "harina_maiz",
+     "cant": 0.25,
+     "unidad": "taza"
+    },
+    {
+     "id": "chocolate",
+     "cant": 1.0,
+     "unidad": "tablilla"
+    },
+    {
+     "id": "leche",
+     "cant": 2.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "agua",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "canela",
+     "cant": 1.0,
+     "unidad": "raja"
+    },
+    {
+     "id": "azucar",
+     "cant": 2.0,
+     "unidad": "cda"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Disuelve la harina de maíz en el agua."
+    },
+    {
+     "t": "Calienta la leche con la canela y el chocolate hasta que se derrita."
+    },
+    {
+     "t": "Agrega la harina disuelta sin dejar de mover."
+    },
+    {
+     "t": "Cocina a fuego bajo moviendo hasta que espese. Agrega azúcar al gusto.",
+     "min": 8
+    }
+   ],
+   "emoji": "🍫"
+  },
+  {
+   "id": "agua_pepino",
+   "nombre": "Agua de pepino con limón",
+   "categoria": "postre",
+   "minutos": 10,
+   "porciones": 4,
+   "equipo": [
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Muy refrescante.",
+   "ingredientes": [
+    {
+     "id": "pepino",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "limon",
+     "cant": 2.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "agua",
+     "cant": 6.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "azucar",
+     "cant": 0.33,
+     "unidad": "taza"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Pela el pepino y pártelo en trozos."
+    },
+    {
+     "t": "Licúalo con 2 tazas de agua y el jugo de los limones."
+    },
+    {
+     "t": "Cuela si quieres, y agrega el resto del agua y el azúcar."
+    }
+   ],
+   "emoji": "🥒"
+  },
+  {
+   "id": "agua_pina",
+   "nombre": "Agua de piña",
+   "categoria": "postre",
+   "minutos": 10,
+   "porciones": 4,
+   "equipo": [
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Dulce y tropical.",
+   "ingredientes": [
+    {
+     "id": "pina",
+     "cant": 2.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "agua",
+     "cant": 6.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "azucar",
+     "cant": 0.25,
+     "unidad": "taza"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Licúa la piña en trozos con 2 tazas de agua."
+    },
+    {
+     "t": "Cuela y mezcla con el resto del agua y el azúcar."
+    },
+    {
+     "t": "Sirve con hielo."
+    }
+   ],
+   "emoji": "🍍"
+  },
+  {
+   "id": "licuado_mango",
+   "nombre": "Licuado de mango",
+   "categoria": "postre",
+   "minutos": 5,
+   "porciones": 1,
+   "equipo": [
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Cremoso y dulce.",
+   "ingredientes": [
+    {
+     "id": "mango",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "leche",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "azucar",
+     "cant": 1.0,
+     "unidad": "cda"
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Pela el mango y quítale el hueso."
+    },
+    {
+     "t": "Licúa todo hasta que esté suave."
+    }
+   ],
+   "emoji": "🥭"
+  },
+  {
+   "id": "licuado_chocolate",
+   "nombre": "Licuado de chocolate con plátano",
+   "categoria": "postre",
+   "minutos": 5,
+   "porciones": 1,
+   "equipo": [
+    "licuadora"
+   ],
+   "dificultad": "Fácil",
+   "descripcion": "Para el antojo de algo dulce.",
+   "ingredientes": [
+    {
+     "id": "leche",
+     "cant": 1.0,
+     "unidad": "taza"
+    },
+    {
+     "id": "chocolate",
+     "cant": 0.5,
+     "unidad": "tablilla"
+    },
+    {
+     "id": "platano",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "avena",
+     "cant": 2.0,
+     "unidad": "cda",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Pica el chocolate."
+    },
+    {
+     "t": "Licúa todo hasta que no queden trocitos."
+    }
+   ],
+   "emoji": "🍫"
+  },
+  {
+   "id": "platanos_condensada",
+   "nombre": "Plátanos con leche condensada",
+   "categoria": "postre",
+   "minutos": 5,
+   "porciones": 1,
+   "equipo": [],
+   "dificultad": "Fácil",
+   "descripcion": "El postre más rápido.",
+   "ingredientes": [
+    {
+     "id": "platano",
+     "cant": 1.0,
+     "unidad": "pieza"
+    },
+    {
+     "id": "leche_condensada",
+     "cant": 2.0,
+     "unidad": "cda"
+    },
+    {
+     "id": "canela",
+     "unidad": "una pizca",
+     "opcional": true
+    },
+    {
+     "id": "galletas_maria",
+     "cant": 2.0,
+     "unidad": "pieza",
+     "opcional": true
+    }
+   ],
+   "pasos": [
+    {
+     "t": "Corta el plátano en rodajas."
+    },
+    {
+     "t": "Báñalo con leche condensada."
+    },
+    {
+     "t": "Agrega canela o galleta desmoronada encima."
+    }
+   ],
+   "emoji": "🍌"
   }
  ]
 }
