@@ -478,7 +478,9 @@
      "min": 3
     }
    ],
-   "emoji": "🍳"
+   "emoji": "🍳",
+   "listo": "El huevo se ve cocido pero todavía brillante y suave; si se ve seco, ya se pasó.",
+   "tip": "Apaga el fuego un poquito antes: el calor del sartén termina de cocerlo."
   },
   {
    "id": "huevos_rancheros",
@@ -562,7 +564,9 @@
      "t": "Coloca los huevos sobre las tortillas y báñalos con la salsa."
     }
    ],
-   "emoji": "🍳"
+   "emoji": "🍳",
+   "listo": "La clara está blanca por completo y la orilla doradita; la yema sigue suave si la mueves.",
+   "tip": "Si la salsa salpica al freírla, tapa el sartén a medias."
   },
   {
    "id": "chilaquiles_rojos",
@@ -656,7 +660,9 @@
      "t": "Sirve con crema, queso y, si quieres, un huevo estrellado encima."
     }
    ],
-   "emoji": "🌶️"
+   "emoji": "🌶️",
+   "listo": "Los totopos están dorados y truenan al morderlos antes de bañarlos en salsa.",
+   "tip": "Baña los totopos justo antes de comer para que no se aguaden. Las tortillas de ayer quedan mejor."
   },
   {
    "id": "chilaquiles_verdes",
@@ -752,7 +758,9 @@
      "t": "Agrega los totopos, revuelve y sirve con crema, queso y pollo deshebrado si tienes."
     }
    ],
-   "emoji": "🥬"
+   "emoji": "🥬",
+   "listo": "La salsa se oscurece un poco al freírla y huele menos a tomate crudo.",
+   "tip": "Si la salsa quedó muy ácida, agrega una pizca de azúcar."
   },
   {
    "id": "huevo_chorizo",
@@ -808,7 +816,9 @@
      "min": 3
     }
    ],
-   "emoji": "🍳"
+   "emoji": "🍳",
+   "listo": "El chorizo suelta su grasa roja y se ve doradito antes de agregar el huevo.",
+   "tip": "No le pongas aceite: el chorizo trae suficiente grasa."
   },
   {
    "id": "huevo_jamon",
@@ -864,7 +874,9 @@
      "min": 3
     }
    ],
-   "emoji": "🥓"
+   "emoji": "🥓",
+   "listo": "El jamón tiene orillas doradas y el huevo ya no se ve líquido.",
+   "tip": "Corta el jamón en cuadritos pequeños para que se dore más rápido."
   },
   {
    "id": "papas_huevo",
@@ -928,7 +940,9 @@
      "t": "Agrega los huevos batidos con sal y revuelve hasta que se cocinen."
     }
    ],
-   "emoji": "🥔"
+   "emoji": "🥔",
+   "listo": "Al picar la papa con el tenedor entra sin esfuerzo y tiene partes doradas.",
+   "tip": "Corta la papa en cubos chicos y parejos para que se cuezan igual."
   },
   {
    "id": "huevos_nopales",
@@ -997,7 +1011,9 @@
      "t": "Agrega los huevos batidos con sal y revuelve hasta que se cocinen."
     }
    ],
-   "emoji": "🌵"
+   "emoji": "🌵",
+   "listo": "Los nopales cambian de verde brillante a verde olivo y ya no sueltan baba.",
+   "tip": "No los tapes mientras se cocinan: así se evapora la baba."
   },
   {
    "id": "hot_cakes",
@@ -1074,7 +1090,9 @@
      "min": 1
     }
    ],
-   "emoji": "🥞"
+   "emoji": "🥞",
+   "listo": "Salen burbujas que se revientan en la superficie y la orilla se ve seca: es hora de voltear.",
+   "tip": "El primero casi siempre sale feo: el sartén apenas está tomando temperatura."
   },
   {
    "id": "avena_platano",
@@ -1129,7 +1147,9 @@
      "t": "Agrega el azúcar y el plátano en rodajas."
     }
    ],
-   "emoji": "🥣"
+   "emoji": "🥣",
+   "listo": "La avena espesa y se ve cremosa; al mover se ve el fondo de la olla por un segundo.",
+   "tip": "Al enfriarse espesa más; si la recalientas, agrégale un chorrito de leche."
   },
   {
    "id": "licuado_platano",
@@ -1181,7 +1201,9 @@
      "t": "Sirve frío."
     }
    ],
-   "emoji": "🍌"
+   "emoji": "🍌",
+   "listo": "No queda ningún trozo de plátano.",
+   "tip": "Con plátano congelado en rodajas queda espeso y frío como malteada."
   },
   {
    "id": "arroz_rojo",
@@ -1274,7 +1296,9 @@
      "min": 5
     }
    ],
-   "emoji": "🍚"
+   "emoji": "🍚",
+   "listo": "Al freírlo, el arroz se pone blanco opaco y suena como arena al moverlo.",
+   "tip": "No destapes ni muevas el arroz mientras se cuece, o quedará batido."
   },
   {
    "id": "sopa_fideo",
@@ -1363,7 +1387,9 @@
      "t": "Sirve con crema o unas gotas de limón."
     }
    ],
-   "emoji": "🍜"
+   "emoji": "🍜",
+   "listo": "El fideo se ve café clarito al dorarlo; si se pone café oscuro, ya se quemó.",
+   "tip": "Prueba un fideo: debe estar suave pero sin deshacerse."
   },
   {
    "id": "tinga_pollo",
@@ -1448,7 +1474,9 @@
      "min": 5
     }
    ],
-   "emoji": "🍗"
+   "emoji": "🍗",
+   "listo": "La salsa casi se seca y se pega al pollo, sin caldo en el fondo.",
+   "tip": "El caldo de cocer el pollo sirve para una sopa de fideo."
   },
   {
    "id": "picadillo",
@@ -1529,7 +1557,9 @@
      "min": 15
     }
    ],
-   "emoji": "🥩"
+   "emoji": "🥩",
+   "listo": "La carne ya no está rosa y la papa se deja picar fácil.",
+   "tip": "Rinde para varios días y sirve para tacos, tostadas o tortas."
   },
   {
    "id": "bistec_mexicana",
@@ -1592,7 +1622,9 @@
      "min": 8
     }
    ],
-   "emoji": "🥩"
+   "emoji": "🥩",
+   "listo": "El jitomate se deshace y se forma una salsita espesa.",
+   "tip": "Sartén muy caliente y poca carne a la vez, para que se dore en lugar de hervirse."
   },
   {
    "id": "calabacitas_mexicana",
@@ -1670,7 +1702,9 @@
      "t": "Si tienes, agrega queso en cubitos al final."
     }
    ],
-   "emoji": "🥒"
+   "emoji": "🥒",
+   "listo": "La calabacita está suave pero conserva su forma y color.",
+   "tip": "No le pongas agua: la calabacita suelta la suya."
   },
   {
    "id": "pollo_salsa_verde",
@@ -1755,7 +1789,9 @@
      "min": 10
     }
    ],
-   "emoji": "🍗"
+   "emoji": "🍗",
+   "listo": "La salsa cambia a verde oscuro y cubre el pollo.",
+   "tip": "Guarda un poco del caldo: si la salsa se espesa de más, agrégale un chorrito."
   },
   {
    "id": "caldo_pollo",
@@ -1850,7 +1886,9 @@
      "t": "Sirve con limón y cilantro picado."
     }
    ],
-   "emoji": "🍲"
+   "emoji": "🍲",
+   "listo": "El pollo se separa del hueso fácilmente y las verduras están suaves.",
+   "tip": "Quitar la espuma del principio deja el caldo más limpio y claro."
   },
   {
    "id": "enfrijoladas",
@@ -1926,7 +1964,9 @@
      "t": "Sirve con queso, crema y cebolla picada."
     }
    ],
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "listo": "La salsa de frijol queda como atole: cubre la cuchara sin escurrir.",
+   "tip": "Si los frijoles están muy espesos, licúalos con un poco de su caldo o con agua."
   },
   {
    "id": "entomatadas",
@@ -2010,7 +2050,9 @@
      "t": "Sirve con más salsa, crema y queso."
     }
    ],
-   "emoji": "🍅"
+   "emoji": "🍅",
+   "listo": "La salsa se oscurece un poco al freírla y ya no huele a tomate crudo.",
+   "tip": "Pasa la tortilla por la salsa caliente rápido para que no se rompa."
   },
   {
    "id": "rajas_crema",
@@ -2085,7 +2127,9 @@
      "min": 3
     }
    ],
-   "emoji": "🫑"
+   "emoji": "🫑",
+   "listo": "La piel del chile queda negra y con ampollas antes de meterlo en la bolsa.",
+   "tip": "Lávate las manos después de pelar los chiles y no te toques los ojos."
   },
   {
    "id": "papas_chorizo",
@@ -2142,7 +2186,9 @@
      "min": 5
     }
    ],
-   "emoji": "🥔"
+   "emoji": "🥔",
+   "listo": "Las papas tienen orillas doradas y están teñidas de rojo por el chorizo.",
+   "tip": "Aplasta un poco las papas para que absorban el sabor."
   },
   {
    "id": "espagueti_rojo",
@@ -2224,7 +2270,9 @@
      "t": "Agrega el espagueti, mezcla y sirve con queso."
     }
    ],
-   "emoji": "🍝"
+   "emoji": "🍝",
+   "listo": "Al morder la pasta está suave pero todavía firme al centro.",
+   "tip": "Guarda media taza del agua de la pasta para aflojar la salsa si queda muy espesa."
   },
   {
    "id": "atun_mexicana",
@@ -2299,7 +2347,9 @@
      "t": "Sirve en tostadas con limón."
     }
    ],
-   "emoji": "🐟"
+   "emoji": "🐟",
+   "listo": "El jitomate se suaviza y el atún se calienta sin secarse.",
+   "tip": "Escurre muy bien el atún para que no quede aguado."
   },
   {
    "id": "nopales_guisados",
@@ -2365,7 +2415,9 @@
      "min": 5
     }
    ],
-   "emoji": "🌵"
+   "emoji": "🌵",
+   "listo": "Los nopales ya no sueltan baba y el jitomate se deshace.",
+   "tip": "Si se te hace mucha baba, agrega un chorrito de limón."
   },
   {
    "id": "quesadillas",
@@ -2420,7 +2472,9 @@
      "min": 3
     }
    ],
-   "emoji": "🧀"
+   "emoji": "🧀",
+   "listo": "El queso escurre por la orilla y la tortilla tiene manchitas doradas.",
+   "tip": "Fuego medio: si está muy alto, la tortilla se quema antes de que el queso se derrita."
   },
   {
    "id": "sincronizadas",
@@ -2468,7 +2522,9 @@
      "min": 4
     }
    ],
-   "emoji": "🫓"
+   "emoji": "🫓",
+   "listo": "La tortilla está dorada y crujiente, con el queso derretido.",
+   "tip": "Aplástala con la espátula para que el queso pegue las dos tortillas."
   },
   {
    "id": "molletes",
@@ -2540,7 +2596,9 @@
      "t": "Si tienes, sirve con pico de gallo: jitomate, cebolla y chile picados con sal."
     }
    ],
-   "emoji": "🥖"
+   "emoji": "🥖",
+   "listo": "El queso se ve derretido y el pan cruje por abajo.",
+   "tip": "Tapar el sartén hace de mini horno y derrite el queso."
   },
   {
    "id": "tostadas_tinga",
@@ -2599,7 +2657,9 @@
      "t": "Pon la tinga encima y termina con lechuga, crema y queso."
     }
    ],
-   "emoji": "🍗"
+   "emoji": "🍗",
+   "listo": "La tinga está caliente y la tostada sigue crujiente.",
+   "tip": "Úntale frijoles primero: hacen de pegamento y la tostada no se rompe tanto."
   },
   {
    "id": "burritos_frijol",
@@ -2656,7 +2716,9 @@
      "min": 2
     }
    ],
-   "emoji": "🌯"
+   "emoji": "🌯",
+   "listo": "El burrito tiene la tortilla dorada y el queso derretido por dentro.",
+   "tip": "Dóralo empezando por el lado de la orilla para que no se abra."
   },
   {
    "id": "enchiladas_verdes",
@@ -2749,7 +2811,9 @@
      "t": "Termina con crema y queso."
     }
    ],
-   "emoji": "🌮"
+   "emoji": "🌮",
+   "listo": "La salsa se ve verde oscuro y espesa, como para cubrir la tortilla.",
+   "tip": "Pasa la tortilla por aceite caliente un segundo antes de la salsa para que no se deshaga."
   },
   {
    "id": "taquitos_dorados",
@@ -2821,7 +2885,9 @@
      "t": "Escúrrelos en servilleta y sirve con lechuga, crema y queso."
     }
    ],
-   "emoji": "🌮"
+   "emoji": "🌮",
+   "listo": "Los taquitos están dorados parejo y suenan crujientes al tocarlos con la pinza.",
+   "tip": "Fríelos con la orilla hacia abajo primero para que no se abran, o usa palillos."
   },
   {
    "id": "tortas_jamon",
@@ -2892,7 +2958,9 @@
      "min": 3
     }
    ],
-   "emoji": "🥪"
+   "emoji": "🥪",
+   "listo": "El pan está tibio y crujiente por fuera.",
+   "tip": "Úntale frijoles de un lado y mayonesa del otro para que no se seque."
   },
   {
    "id": "esquites",
@@ -2957,7 +3025,9 @@
      "t": "Agrega mayonesa, queso, limón y chile al gusto."
     }
    ],
-   "emoji": "🌽"
+   "emoji": "🌽",
+   "listo": "Los granos se ven brillantes y algunos empiezan a dorarse.",
+   "tip": "Sirve con mayonesa, limón, queso y chile en polvo, como en la calle."
   },
   {
    "id": "guacamole",
@@ -3021,7 +3091,9 @@
      "t": "Mezcla todo con el jugo del limón y sal."
     }
    ],
-   "emoji": "🥑"
+   "emoji": "🥑",
+   "listo": "El aguacate está machacado pero todavía con trocitos.",
+   "tip": "Si sobra, cúbrelo con plástico pegado a la superficie para que no se ponga negro."
   },
   {
    "id": "salsa_roja",
@@ -3070,7 +3142,9 @@
      "t": "Licúa con la cebolla, el ajo, sal y un poco del agua."
     }
    ],
-   "emoji": "🍅"
+   "emoji": "🍅",
+   "listo": "Los jitomates se ven suaves y con la piel arrugada.",
+   "tip": "Asados en el sartén sin aceite quedan más sabrosos que hervidos."
   },
   {
    "id": "salsa_verde",
@@ -3124,7 +3198,9 @@
      "t": "Licúa con la cebolla, el ajo, el cilantro y sal."
     }
    ],
-   "emoji": "🫙"
+   "emoji": "🫙",
+   "listo": "Los tomates cambian de verde brillante a verde olivo.",
+   "tip": "No los dejes reventar al hervirlos; la salsa sabe mejor si siguen enteros."
   },
   {
    "id": "hotdogs",
@@ -3185,7 +3261,9 @@
      "t": "Arma con jitomate, cebolla y jalapeño picados, y mayonesa."
     }
    ],
-   "emoji": "🌭"
+   "emoji": "🌭",
+   "listo": "Las salchichas están calientes al centro y algo infladas.",
+   "tip": "Hazles cortes pequeños para que no se revienten."
   },
   {
    "id": "arroz_leche",
@@ -3247,7 +3325,9 @@
      "t": "Agrega la vainilla y sirve con canela en polvo."
     }
    ],
-   "emoji": "🍚"
+   "emoji": "🍚",
+   "listo": "Al mover se ve el fondo de la olla un momento y el arroz está muy suave.",
+   "tip": "Al enfriarse espesa mucho; apágalo cuando todavía se vea un poco aguado."
   },
   {
    "id": "horchata",
@@ -3307,7 +3387,9 @@
      "t": "Sirve con hielo."
     }
    ],
-   "emoji": "🥛"
+   "emoji": "🥛",
+   "listo": "No se sienten granitos de arroz al probarla.",
+   "tip": "Remojar el arroz desde la noche anterior hace que quede más cremosa."
   },
   {
    "id": "jamaica",
@@ -3349,7 +3431,9 @@
      "t": "Sirve con hielo."
     }
    ],
-   "emoji": "🌺"
+   "emoji": "🌺",
+   "listo": "El agua queda de color rojo muy oscuro.",
+   "tip": "Con la flor ya hervida puedes hacer una segunda tanda, más clarita."
   },
   {
    "id": "agua_limon",
@@ -3388,7 +3472,9 @@
      "t": "Sirve con hielo."
     }
    ],
-   "emoji": "🍋"
+   "emoji": "🍋",
+   "listo": "Se disuelve toda el azúcar.",
+   "tip": "Disuelve el azúcar en un poco de agua antes de agregar el resto."
   },
   {
    "id": "chocolate_caliente",
@@ -3429,7 +3515,9 @@
      "t": "Para la espuma, lícualo unos segundos con cuidado (tapa bien, está caliente)."
     }
    ],
-   "emoji": "☕"
+   "emoji": "☕",
+   "listo": "El chocolate se disuelve por completo y no quedan grumos.",
+   "tip": "No dejes que la leche hierva fuerte, se sube y se tira."
   },
   {
    "id": "cafe_olla",
@@ -3477,7 +3565,9 @@
      "min": 5
     }
    ],
-   "emoji": "☕"
+   "emoji": "☕",
+   "listo": "El agua toma color café oscuro y huele a canela.",
+   "tip": "El piloncillo le da el sabor tradicional; si tienes, úsalo en lugar de azúcar."
   },
   {
    "id": "licuado_fresa",
@@ -3521,7 +3611,9 @@
      "t": "Licúa todo hasta que esté suave."
     }
    ],
-   "emoji": "🍓"
+   "emoji": "🍓",
+   "listo": "No quedan trozos de fresa.",
+   "tip": "Lava bien las fresas y quítales las hojas."
   },
   {
    "id": "platanos_fritos",
@@ -3574,7 +3666,9 @@
      "t": "Espolvorea azúcar y canela, y sirve con crema."
     }
    ],
-   "emoji": "🍌"
+   "emoji": "🍌",
+   "listo": "El plátano está dorado por fuera y suavecito por dentro.",
+   "tip": "Entre más maduro (con manchas negras), más dulce queda."
   },
   {
    "id": "fresas_crema",
@@ -3619,7 +3713,9 @@
      "t": "Cubre las fresas con la crema."
     }
    ],
-   "emoji": "🍓"
+   "emoji": "🍓",
+   "listo": "La crema está bien mezclada con la leche condensada o el azúcar.",
+   "tip": "Refrigera un rato antes de servir: sabe mejor fría."
   },
   {
    "id": "mangonada",
@@ -3659,7 +3755,9 @@
      "t": "Agrega jugo de limón, sal y chile en polvo si tienes."
     }
    ],
-   "emoji": "🥭"
+   "emoji": "🥭",
+   "listo": "El mango está en cubos jugosos.",
+   "tip": "Escoge mangos que se sientan suaves al apretarlos un poco."
   },
   {
    "id": "huevos_divorciados",
@@ -3739,7 +3837,9 @@
      "t": "Pon cada huevo sobre una tortilla: uno con salsa roja y otro con verde. Frijoles en medio."
     }
    ],
-   "emoji": "🍳"
+   "emoji": "🍳",
+   "listo": "Cada salsa se oscurece un poco al freírla y espesa.",
+   "tip": "Haz las dos salsas al mismo tiempo en dos ollas para ahorrar tiempo."
   },
   {
    "id": "pan_frances",
@@ -3807,7 +3907,9 @@
      "t": "Espolvorea azúcar (y acompaña con plátano)."
     }
    ],
-   "emoji": "🍞"
+   "emoji": "🍞",
+   "listo": "Las rebanadas tienen color dorado parejo y ya no están aguadas al centro.",
+   "tip": "Usa pan de un día antes: absorbe la mezcla sin deshacerse."
   },
   {
    "id": "omelette_champinones",
@@ -3872,7 +3974,9 @@
      "min": 1
     }
    ],
-   "emoji": "🍄"
+   "emoji": "🍄",
+   "listo": "La superficie está casi cuajada pero brilla un poco: es momento de doblar.",
+   "tip": "Fuego bajo: el omelette debe quedar amarillo, no café."
   },
   {
    "id": "huevo_salsa_verde",
@@ -3948,7 +4052,9 @@
      "min": 5
     }
    ],
-   "emoji": "🍳"
+   "emoji": "🍳",
+   "listo": "La clara está blanca y cuajada; la yema puede quedar suave.",
+   "tip": "Abre cada huevo en una taza antes de echarlo a la salsa, por si alguno viene malo."
   },
   {
    "id": "burritos_huevo",
@@ -4014,7 +4120,9 @@
      "t": "Unta frijoles, agrega el huevo y el queso, y enrolla."
     }
    ],
-   "emoji": "🌯"
+   "emoji": "🌯",
+   "listo": "El huevo está cocido y no escurre.",
+   "tip": "Puedes hacerlos en la noche, envolverlos en servilleta y calentarlos en el sartén en la mañana."
   },
   {
    "id": "licuado_avena_manzana",
@@ -4062,7 +4170,9 @@
      "t": "Licúa todo hasta que quede suave."
     }
    ],
-   "emoji": "🍎"
+   "emoji": "🍎",
+   "listo": "No quedan trozos de manzana ni de avena.",
+   "tip": "Deja la cáscara de la manzana: tiene fibra y llena más."
   },
   {
    "id": "atole_vainilla",
@@ -4118,7 +4228,9 @@
      "min": 5
     }
    ],
-   "emoji": "🥛"
+   "emoji": "🥛",
+   "listo": "Espesa y cubre la cuchara como una capa delgada.",
+   "tip": "Mueve todo el tiempo para que no se haga grumos ni se pegue."
   },
   {
    "id": "sopa_lentejas",
@@ -4206,7 +4318,9 @@
      "t": "En algunas casas se sirve con plátano en rodajas."
     }
    ],
-   "emoji": "🍲"
+   "emoji": "🍲",
+   "listo": "Las lentejas se aplastan fácil con la lengua.",
+   "tip": "Rinde mucho y sabe mejor al día siguiente."
   },
   {
    "id": "sopa_coditos",
@@ -4280,7 +4394,9 @@
      "min": 12
     }
    ],
-   "emoji": "🍜"
+   "emoji": "🍜",
+   "listo": "Los coditos se doran parejo, color café clarito.",
+   "tip": "Prueba de sal al final: el consomé ya trae sal."
   },
   {
    "id": "ensalada_coditos",
@@ -4352,7 +4468,9 @@
      "t": "Refrigera un rato antes de servir."
     }
    ],
-   "emoji": "🥗"
+   "emoji": "🥗",
+   "listo": "Los coditos están suaves y ya fríos antes de mezclar.",
+   "tip": "Enjuágalos con agua fría después de cocerlos para que no se peguen."
   },
   {
    "id": "frijoles_charros",
@@ -4431,7 +4549,9 @@
      "min": 15
     }
    ],
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "listo": "El caldo se pone rojizo y sabe a tocino.",
+   "tip": "Es mejor con los frijoles de olla y su caldo, no refritos."
   },
   {
    "id": "frijoles_refritos",
@@ -4487,7 +4607,9 @@
      "t": "Sirve con queso desmoronado."
     }
    ],
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "listo": "Se despegan del sartén al mover y forman una masa espesa.",
+   "tip": "Si se secan mucho, agrega un chorrito de caldo de frijol o de agua."
   },
   {
    "id": "arroz_blanco",
@@ -4566,7 +4688,9 @@
      "min": 5
     }
    ],
-   "emoji": "🍚"
+   "emoji": "🍚",
+   "listo": "Al freírlo se ve blanco opaco, sin dorarse.",
+   "tip": "La regla de oro: 2 tazas de agua por 1 de arroz."
   },
   {
    "id": "bistec_encebollado",
@@ -4626,7 +4750,9 @@
      "min": 2
     }
    ],
-   "emoji": "🧅"
+   "emoji": "🧅",
+   "listo": "La cebolla está dorada y suave; la carne ya no está rosa por dentro.",
+   "tip": "No cocines la carne de más o se pone dura como suela."
   },
   {
    "id": "pollo_mexicana",
@@ -4686,7 +4812,9 @@
      "min": 8
     }
    ],
-   "emoji": "🍗"
+   "emoji": "🍗",
+   "listo": "El pollo está blanco por dentro al partir el trozo más grande.",
+   "tip": "Corta el pollo en trozos parejos para que se cuezan igual."
   },
   {
    "id": "ejotes_huevo",
@@ -4750,7 +4878,9 @@
      "min": 3
     }
    ],
-   "emoji": "🫛"
+   "emoji": "🫛",
+   "listo": "Los ejotes están verdes brillantes y suaves, pero todavía crujen un poco.",
+   "tip": "Quítales las puntas antes de cocerlos."
   },
   {
    "id": "tortitas_papa",
@@ -4813,7 +4943,9 @@
      "t": "Escúrrelas en servilleta. Van bien con salsa verde o con lechuga."
     }
    ],
-   "emoji": "🥔"
+   "emoji": "🥔",
+   "listo": "Están doradas por los dos lados y se despegan solas del sartén.",
+   "tip": "Aceite bien caliente: si está frío, las tortitas se deshacen y absorben grasa."
   },
   {
    "id": "albondigas_chipotle",
@@ -4899,7 +5031,9 @@
      "min": 30
     }
    ],
-   "emoji": "🧆"
+   "emoji": "🧆",
+   "listo": "Al partir una albóndiga ya no está rosa al centro.",
+   "tip": "Mójate las manos al hacer las bolitas para que no se pegue la carne."
   },
   {
    "id": "sopa_verduras",
@@ -4999,7 +5133,9 @@
      "min": 8
     }
    ],
-   "emoji": "🥕"
+   "emoji": "🥕",
+   "listo": "La zanahoria y la papa se dejan picar fácil.",
+   "tip": "Agrega primero las verduras duras y al final las suaves."
   },
   {
    "id": "pollo_verduras",
@@ -5075,7 +5211,9 @@
      "min": 3
     }
    ],
-   "emoji": "🥦"
+   "emoji": "🥦",
+   "listo": "El brócoli se ve verde brillante y todavía cruje un poco.",
+   "tip": "Fuego alto y mover rápido: así las verduras quedan crujientes."
   },
   {
    "id": "chiles_rellenos",
@@ -5160,7 +5298,9 @@
      "t": "Sirve con una salsa de jitomate licuado con cebolla y ajo, hervida 5 minutos."
     }
    ],
-   "emoji": "🫑"
+   "emoji": "🫑",
+   "listo": "Las claras forman picos firmes que no se caen al voltear el plato.",
+   "tip": "Si el huevo no se pega al chile, pásalo antes por más harina."
   },
   {
    "id": "sopes",
@@ -5243,7 +5383,9 @@
      "t": "Úntales frijoles y agrega lechuga, crema, queso y salsa."
     }
    ],
-   "emoji": "🫓"
+   "emoji": "🫓",
+   "listo": "La masa se despega del comal y tiene manchitas doradas.",
+   "tip": "Si la masa se agrieta, le falta agua; si se pega en las manos, le falta harina."
   },
   {
    "id": "tacos_papa",
@@ -5315,7 +5457,9 @@
      "t": "Sirve con lechuga, crema, queso y salsa."
     }
    ],
-   "emoji": "🌮"
+   "emoji": "🌮",
+   "listo": "Están dorados y crujientes por todos lados.",
+   "tip": "Pon el taco con la orilla hacia abajo al freírlo para que no se abra."
   },
   {
    "id": "tostadas_frijol",
@@ -5374,7 +5518,9 @@
      "t": "Agrega lechuga, crema, queso y aguacate."
     }
    ],
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "listo": "Los frijoles están calientes y la tostada sigue crujiente.",
+   "tip": "Arma justo antes de comer para que no se aguaden."
   },
   {
    "id": "nachos",
@@ -5436,7 +5582,9 @@
      "t": "Agrega jalapeños, jitomate picado y crema."
     }
    ],
-   "emoji": "🧀"
+   "emoji": "🧀",
+   "listo": "El queso está derretido y corre al mover la cuchara.",
+   "tip": "Si el queso se pone chicloso, agrega un chorrito de leche y mueve a fuego bajo."
   },
   {
    "id": "enchiladas_rojas",
@@ -5534,7 +5682,9 @@
      "t": "Si quieres, acompaña con papa y zanahoria cocidas y doradas en el mismo sartén."
     }
    ],
-   "emoji": "🌶️"
+   "emoji": "🌶️",
+   "listo": "La salsa está espesa y cubre la tortilla.",
+   "tip": "Quítale bien las semillas a los chiles para que no pique ni amargue."
   },
   {
    "id": "pico_gallo",
@@ -5584,7 +5734,9 @@
      "t": "Mezcla con el jugo de limón y sal."
     }
    ],
-   "emoji": "🍅"
+   "emoji": "🍅",
+   "listo": "Todo está picado del mismo tamaño.",
+   "tip": "Hazlo poco antes de comer; con el tiempo suelta mucha agua."
   },
   {
    "id": "pepinos_chile",
@@ -5624,7 +5776,9 @@
      "t": "Agrega limón, sal y chile en polvo."
     }
    ],
-   "emoji": "🥒"
+   "emoji": "🥒",
+   "listo": "El pepino está crujiente y frío.",
+   "tip": "Refrigéralos un rato antes: fríos saben mucho mejor."
   },
   {
    "id": "tacos_bistec",
@@ -5695,7 +5849,9 @@
      "t": "Sirve la carne en las tortillas con cebolla y cilantro picados, limón y salsa."
     }
    ],
-   "emoji": "🌮"
+   "emoji": "🌮",
+   "listo": "La carne tiene orillas doradas y ya no suelta jugo rosado.",
+   "tip": "Corta la carne en cuadritos chicos para que se dore rápido."
   },
   {
    "id": "carlota_limon",
@@ -5744,7 +5900,9 @@
      "t": "Refrigera al menos 3 horas."
     }
    ],
-   "emoji": "🍋"
+   "emoji": "🍋",
+   "listo": "La crema se espesa al agregar el limón y la carlota se ve firme después de refrigerar.",
+   "tip": "Ralla un poco de cáscara de limón encima para que huela más rico."
   },
   {
    "id": "champurrado",
@@ -5804,7 +5962,9 @@
      "min": 8
     }
    ],
-   "emoji": "🍫"
+   "emoji": "🍫",
+   "listo": "Espesa como atole y cubre la cuchara.",
+   "tip": "Disuelve bien la harina en agua fría primero o se hará grumos."
   },
   {
    "id": "agua_pepino",
@@ -5850,7 +6010,9 @@
      "t": "Cuela si quieres, y agrega el resto del agua y el azúcar."
     }
    ],
-   "emoji": "🥒"
+   "emoji": "🥒",
+   "listo": "El pepino queda licuado por completo, sin trozos.",
+   "tip": "Unas hojas de hierbabuena la hacen todavía más refrescante."
   },
   {
    "id": "agua_pina",
@@ -5891,7 +6053,9 @@
      "t": "Sirve con hielo."
     }
    ],
-   "emoji": "🍍"
+   "emoji": "🍍",
+   "listo": "La piña queda licuada sin trozos grandes.",
+   "tip": "Puedes licuar también el corazón de la piña: tiene sabor."
   },
   {
    "id": "licuado_mango",
@@ -5929,7 +6093,9 @@
      "t": "Licúa todo hasta que esté suave."
     }
    ],
-   "emoji": "🥭"
+   "emoji": "🥭",
+   "listo": "Queda suave y sin hebras.",
+   "tip": "Si el mango está muy fibroso, cuela el licuado."
   },
   {
    "id": "licuado_chocolate",
@@ -5973,7 +6139,9 @@
      "t": "Licúa todo hasta que no queden trocitos."
     }
    ],
-   "emoji": "🍫"
+   "emoji": "🍫",
+   "listo": "No quedan trocitos de chocolate.",
+   "tip": "Calienta un poco de leche para derretir el chocolate antes de licuar."
   },
   {
    "id": "platanos_condensada",
@@ -6018,7 +6186,9 @@
      "t": "Agrega canela o galleta desmoronada encima."
     }
    ],
-   "emoji": "🍌"
+   "emoji": "🍌",
+   "listo": "El plátano está en rodajas y cubierto de leche condensada.",
+   "tip": "Con plátano un poco congelado sabe a helado."
   }
  ]
 }

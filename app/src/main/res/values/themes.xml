@@ -10,6 +10,7 @@
         <item name="colorOnSecondaryContainer">#062105</item>
         <item name="colorTertiary">#8A6A00</item>
         <item name="colorTertiaryContainer">#FFE08C</item>
+        <item name="colorOnTertiaryContainer">#2A2000</item>
         <item name="android:colorBackground">#FFF8F5</item>
         <item name="colorSurface">#FFF8F5</item>
         <item name="android:statusBarColor">#B4410F</item>

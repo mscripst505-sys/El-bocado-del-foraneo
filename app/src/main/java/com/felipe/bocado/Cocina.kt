@@ -20,12 +20,17 @@ object Cocina {
     fun faltantes(r: Receta, tengo: Set<String>, basicos: Set<String>): List<String> =
         r.ingredientes.filter { !it.opcional && it.id !in tengo && it.id !in basicos }.map { it.id }.distinct()
 
-    data class Resultado(val receta: Receta, val faltan: List<String>)
+    data class Resultado(val receta: Receta, val faltan: List<String>, val usaUrgentes: List<String> = emptyList())
 
-    /** Ordena: primero las que puedes hacer, luego las que casi, luego el resto */
-    fun clasificar(recetas: List<Receta>, tengo: Set<String>, basicos: Set<String>): List<Resultado> =
-        recetas.map { Resultado(it, faltantes(it, tengo, basicos)) }
-            .sortedWith(compareBy<Resultado> { it.faltan.size }.thenBy { it.receta.minutos }.thenBy { it.receta.nombre })
+    /**
+     * Ordena: primero las que puedes hacer, luego las que casi, luego el resto.
+     * Dentro de cada grupo van primero las que usan ingredientes que urge gastar.
+     */
+    fun clasificar(recetas: List<Receta>, tengo: Set<String>, basicos: Set<String>, urgentes: Set<String> = emptySet()): List<Resultado> =
+        recetas.map { r ->
+            Resultado(r, faltantes(r, tengo, basicos), r.ingredientes.map { it.id }.filter { it in urgentes }.distinct())
+        }.sortedWith(compareBy<Resultado> { it.faltan.size }.thenByDescending { it.usaUrgentes.size }
+            .thenBy { it.receta.minutos }.thenBy { it.receta.nombre })
 }
 
 /** Cantidades bonitas: 0.5 → "½", 1.5 tazas → "1 ½ tazas" */

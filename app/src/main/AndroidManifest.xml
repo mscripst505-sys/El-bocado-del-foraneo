@@ -8,6 +8,10 @@
     <!-- Avisos de temporizadores y de actualización -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Temporizadores que siguen corriendo con la app en segundo plano o la pantalla apagada -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
 
     <application
         android:allowBackup="true"
@@ -35,6 +39,15 @@
         <activity
             android:name=".CocinaActivity"
             android:exported="false" />
+
+        <service
+            android:name=".TemporizadorService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Temporizador de cocina que avisa cuando termina un paso de la receta" />
+        </service>
 
         <receiver
             android:name=".ReceptorInstalacion"

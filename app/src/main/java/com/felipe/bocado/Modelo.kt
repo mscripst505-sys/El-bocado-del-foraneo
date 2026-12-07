@@ -20,7 +20,9 @@ data class Receta(
     val descripcion: String,
     val ingredientes: List<Linea>,
     val pasos: List<Paso>,
-    val emoji: String = "🍽️"
+    val emoji: String = "🍽️",
+    val listo: String = "",
+    val tip: String = ""
 )
 
 class Recetario(val ingredientes: List<Ingrediente>, val recetas: List<Receta>) {
@@ -80,7 +82,9 @@ class Recetario(val ingredientes: List<Ingrediente>, val recetas: List<Receta>) 
                             val p = pa.getJSONObject(j)
                             Paso(p.getString("t"), if (p.has("min")) p.getInt("min") else null)
                         },
-                        emoji = x.optString("emoji", "🍽️").ifBlank { "🍽️" }
+                        emoji = x.optString("emoji", "🍽️").ifBlank { "🍽️" },
+                        listo = x.optString("listo", ""),
+                        tip = x.optString("tip", "")
                     )
                 }
             }

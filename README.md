@@ -48,3 +48,6 @@ No recopila ningún dato. Todo se guarda en tu teléfono. Lee la [política de p
 ## Licencia
 
 Software libre bajo la licencia [GPL-3.0](LICENSE).
+
+### Agregar o editar recetas
+Las recetas se escriben en [`herramientas/recetas.py`](herramientas/recetas.py) (y los tips en `herramientas/tips.py`). Al correr `python3 herramientas/recetas.py` se genera `recetario.json`, revisando que todos los ingredientes existan.

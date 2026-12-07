@@ -19,7 +19,7 @@ object Alarma {
         return String.format(java.util.Locale.US, "%d:%02d", s / 60, s % 60)
     }
 
-    fun avisar(ctx: Context, receta: String, paso: Int) {
+    fun avisar(ctx: Context, recetaId: String, receta: String, paso: Int) {
         try {
             RingtoneManager.getRingtone(ctx, RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM)
                 ?: RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION))?.play()
@@ -39,8 +39,12 @@ object Alarma {
             .setContentTitle("¡Tiempo! · $receta")
             .setContentText("Terminó el temporizador del paso $paso.")
             .setAutoCancel(true)
+            .setContentIntent(android.app.PendingIntent.getActivity(ctx, (recetaId + paso).hashCode(),
+                android.content.Intent(ctx, RecetaActivity::class.java).putExtra(RecetaActivity.EXTRA_ID, recetaId)
+                    .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK),
+                android.app.PendingIntent.FLAG_UPDATE_CURRENT or android.app.PendingIntent.FLAG_IMMUTABLE))
             .setPriority(NotificationCompat.PRIORITY_HIGH)
             .build()
-        try { NotificationManagerCompat.from(ctx).notify(paso, n) } catch (e: SecurityException) { }
+        try { NotificationManagerCompat.from(ctx).notify((recetaId + paso).hashCode(), n) } catch (e: SecurityException) { }
     }
 }

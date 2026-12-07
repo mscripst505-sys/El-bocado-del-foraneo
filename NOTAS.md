@@ -1,15 +1,7 @@
-## El bocado del foráneo 1.2.2
+## El bocado del foráneo 1.3
 
-- El botón **Empezar a cocinar** (modo paso a paso) ahora está arriba en cada receta, para encontrarlo sin bajar.
-- La barra de avance del modo cocina ya marca bien desde el primer paso.
+Para cocinar con más confianza 👩‍🍳
 
-### Novedades de 1.2
-
-Tres detalles para el día a día 🛒
-
-- **Compartir receta:** botón arriba en cada receta para mandarla por WhatsApp o guardarla en tus notas, con las porciones que elegiste.
-- **Filtro ⚡ Rápidas:** recetas de 15 minutos o menos, para cuando tienes prisa.
-- **De la lista de compras a tu refri:** marca lo que compraste y toca «Ya lo compré: pasar a mi refri». Se quita de la lista y se marca solo en Mi refri.
-
-### También en 1.1 (por si te la saltaste)
-- 85 recetas, ícono para cada platillo, receta del día y «Otra al azar», buscador de recetas, modo cocina paso a paso y botón de básicos del foráneo.
+- **¿Ya está listo?** Cada una de las 85 recetas te dice cómo saber que ya quedó (por ejemplo, "la cebolla se ve transparente"), y trae un **tip** para que salga mejor. Lo ves en la receta y en el modo cocina.
+- **Temporizadores que no se pierden:** siguen corriendo y suenan aunque cambies de app, apagues la pantalla o Android cierre la receta. Ves la cuenta regresiva en la notificación, con botón para detenerlo.
+- **🕒 Urge usarlo:** en Mi refri, mantén presionado un ingrediente que se va a echar a perder. Las recetas que lo usan salen primero y te avisan "Usa: jitomate".

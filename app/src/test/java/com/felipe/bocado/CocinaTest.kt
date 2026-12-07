@@ -63,4 +63,15 @@ class CocinaTest {
         assertEquals("limon", Cocina.ingredienteDeCompra("limones", ings))
         assertEquals(null, Cocina.ingredienteDeCompra("Papel de baño", ings))
     }
+
+    @Test
+    fun primeroLasQueUsanLoQueUrge() {
+        fun rec(id: String, ing: String) = Receta(id, id, "comida", 10, 1, listOf("estufa"), "Fácil", "",
+            listOf(Linea(ing, 1.0, "pieza", false)), listOf(Paso("x", null)))
+        val recetas = listOf(rec("a", "huevo"), rec("b", "jitomate"))
+        val res = Cocina.clasificar(recetas, setOf("huevo", "jitomate"), emptySet(), setOf("jitomate"))
+        assertEquals("b", res[0].receta.id)
+        assertEquals(listOf("jitomate"), res[0].usaUrgentes)
+        assertEquals("a", Cocina.clasificar(recetas, setOf("huevo", "jitomate"), emptySet())[0].receta.id)
+    }
 }

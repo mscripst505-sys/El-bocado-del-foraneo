@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 1.3
+- Señal de "ya está listo" y tip en las 85 recetas; temporizadores en segundo plano con notificación; ingredientes que urge usar.
+
 ## 1.2.2
 - La barra de avance del modo cocina marca desde el primer paso; texto del botón más corto.
 

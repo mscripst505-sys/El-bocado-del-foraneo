@@ -60,6 +60,17 @@
                 android:lineSpacingMultiplier="1.15"
                 android:textSize="28sp" />
 
+            <TextView
+                android:id="@+id/cExtra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/fondo_consejo"
+                android:padding="14dp"
+                android:textColor="?attr/colorOnTertiaryContainer"
+                android:textSize="17sp"
+                android:visibility="gone" />
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/cTemporizador"
                 style="@style/Widget.Material3.Button.TonalButton"

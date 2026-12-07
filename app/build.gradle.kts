@@ -11,8 +11,8 @@ android {
         applicationId = "com.felipe.bocado"
         minSdk = 24
         targetSdk = 34
-        versionCode = 5
-        versionName = "1.2.2"
+        versionCode = 6
+        versionName = "1.3"
     }
 
     // La llave de firma NO está en el proyecto: GitHub la recrea en cada compilación

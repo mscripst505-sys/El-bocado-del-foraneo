@@ -1,7 +1,6 @@
 package com.felipe.bocado
 
 import android.os.Bundle
-import android.os.CountDownTimer
 import android.view.GestureDetector
 import android.view.MotionEvent
 import android.view.View
@@ -22,9 +21,9 @@ class CocinaActivity : AppCompatActivity() {
 
     private lateinit var receta: Receta
     private var paso = 0
-    private var reloj: CountDownTimer? = null
-    private var relojPaso = -1
-    private var restante = 0L
+    private val reloj = android.os.Handler(android.os.Looper.getMainLooper())
+    private val tic = object : Runnable { override fun run() { pintarReloj(); reloj.postDelayed(this, 500) } }
+    private lateinit var tExtra: TextView
 
     private lateinit var tNumero: TextView
     private lateinit var tTexto: TextView
@@ -39,6 +38,7 @@ class CocinaActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_cocina)
         receta = Recetario.de(this).receta(intent.getStringExtra(EXTRA_ID) ?: "") ?: run { finish(); return }
+        Temporizadores.cargar(this)
         paso = savedInstanceState?.getInt("paso") ?: 0
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
 
@@ -50,6 +50,7 @@ class CocinaActivity : AppCompatActivity() {
         tNumero = findViewById(R.id.cNumero)
         tTexto = findViewById(R.id.cTexto)
         tEmoji = findViewById(R.id.cEmoji)
+        tExtra = findViewById(R.id.cExtra)
         bReloj = findViewById(R.id.cTemporizador)
         bAnterior = findViewById(R.id.cAnterior)
         bSiguiente = findViewById(R.id.cSiguiente)
@@ -85,9 +86,14 @@ class CocinaActivity : AppCompatActivity() {
         outState.putInt("paso", paso)
     }
 
-    override fun onDestroy() {
-        reloj?.cancel()
-        super.onDestroy()
+    override fun onResume() {
+        super.onResume()
+        reloj.post(tic)
+    }
+
+    override fun onPause() {
+        reloj.removeCallbacks(tic)
+        super.onPause()
     }
 
     private fun ir(nuevo: Int) {
@@ -109,6 +115,7 @@ class CocinaActivity : AppCompatActivity() {
             tTexto.text = "¡Buen provecho! 🎉\n\nYa terminaste: ${receta.nombre}."
             bReloj.visibility = View.GONE
             bSiguiente.text = "Terminar"
+            mostrarExtra(if (receta.tip.isNotBlank()) "💡 Para la próxima: ${receta.tip}" else "")
         } else {
             val p = receta.pasos[paso]
             tEmoji.visibility = if (paso == 0) View.VISIBLE else View.GONE
@@ -116,6 +123,11 @@ class CocinaActivity : AppCompatActivity() {
             tNumero.text = "Paso ${paso + 1} de $total"
             tTexto.text = p.texto
             bSiguiente.text = if (paso == total - 1) "Terminé" else "Siguiente"
+            mostrarExtra(when {
+                paso == total - 1 && receta.listo.isNotBlank() -> "✅ Está listo cuando: ${receta.listo}"
+                paso == 0 && receta.tip.isNotBlank() -> "💡 ${receta.tip}"
+                else -> ""
+            })
             if (p.minutos != null) {
                 bReloj.visibility = View.VISIBLE
                 pintarReloj()
@@ -128,44 +140,32 @@ class CocinaActivity : AppCompatActivity() {
         contenido.announceForAccessibility("${tNumero.text}. ${tTexto.text}")
     }
 
+    private fun mostrarExtra(t: String) {
+        tExtra.text = t
+        tExtra.visibility = if (t.isEmpty()) View.GONE else View.VISIBLE
+    }
+
     private fun pintarReloj() {
+        // Subtítulo: otros temporizadores de esta receta que siguen corriendo
+        val otro = Temporizadores.lista().firstOrNull { it.recetaId == receta.id && it.paso != paso }
+        findViewById<MaterialToolbar>(R.id.barraCocina).subtitle = otro?.let {
+            "⏳ Paso ${it.paso + 1}: ${Alarma.formato((it.fin - System.currentTimeMillis()).coerceAtLeast(0))}"
+        } ?: "Modo cocina"
         val min = receta.pasos.getOrNull(paso)?.minutos ?: return
+        val k = Temporizadores.clave(receta.id, paso)
+        val r = Temporizadores.restante(k)
         bReloj.text = when {
-            relojPaso == paso && reloj != null -> "⏳ ${Alarma.formato(restante)} · detener"
-            relojPaso == paso && restante == 0L -> "✅ ¡Tiempo!"
-            relojPaso >= 0 && reloj != null -> "Iniciar ${Alarma.formato(min * 60_000L)} (hay otro corriendo)"
+            r != null -> "⏳ ${Alarma.formato(r)} · detener"
+            Temporizadores.termino(k) -> "✅ ¡Tiempo! · otra vez"
             else -> "Iniciar ${Alarma.formato(min * 60_000L)}"
         }
     }
 
     private fun alternarReloj() {
         val min = receta.pasos.getOrNull(paso)?.minutos ?: return
-        if (relojPaso == paso && reloj != null) {
-            reloj?.cancel(); reloj = null; relojPaso = -1
-            pintarReloj()
-            return
-        }
-        reloj?.cancel()
-        relojPaso = paso
-        val numero = paso + 1
-        reloj = object : CountDownTimer(min * 60_000L, 500) {
-            override fun onTick(ms: Long) {
-                restante = ms
-                if (paso == relojPaso) { pintarReloj(); supportActionBarSubtitulo("Modo cocina") }
-                else supportActionBarSubtitulo("⏳ Paso $numero: ${Alarma.formato(ms)}")
-            }
-            override fun onFinish() {
-                reloj = null
-                restante = 0
-                supportActionBarSubtitulo("Modo cocina")
-                if (paso == relojPaso) pintarReloj()
-                Alarma.avisar(this@CocinaActivity, receta.nombre, numero)
-            }
-        }.start()
+        val k = Temporizadores.clave(receta.id, paso)
+        if (Temporizadores.restante(k) != null) Temporizadores.detener(this, k)
+        else Temporizadores.iniciar(this, receta, paso, min)
         pintarReloj()
-    }
-
-    private fun supportActionBarSubtitulo(t: String) {
-        findViewById<MaterialToolbar>(R.id.barraCocina).subtitle = t
     }
 }

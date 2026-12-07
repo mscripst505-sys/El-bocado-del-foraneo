@@ -12,6 +12,11 @@ class Despensa(ctx: Context) {
         get() = p.getStringSet("refri", emptySet())!!.toSet()
         set(v) = p.edit().putStringSet("refri", v).apply()
 
+    /** Ingredientes que urge usar antes de que se echen a perder (siempre son parte del refri) */
+    var urgentes: Set<String>
+        get() = p.getStringSet("urgentes", emptySet())!!.toSet()
+        set(v) = p.edit().putStringSet("urgentes", v).apply()
+
     var favoritos: Set<String>
         get() = p.getStringSet("favoritos", emptySet())!!.toSet()
         set(v) = p.edit().putStringSet("favoritos", v).apply()

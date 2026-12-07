@@ -12,6 +12,7 @@ class RecetarioTest {
     @Test fun cargaTodo() {
         assertTrue(recetario.recetas.size >= 80)
         assertTrue(recetario.recetas.all { it.emoji.isNotBlank() })
+        assertTrue(recetario.recetas.all { it.tip.isNotBlank() && it.listo.isNotBlank() })
         assertTrue(recetario.ingredientes.size >= 50)
     }
 

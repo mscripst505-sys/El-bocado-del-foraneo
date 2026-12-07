@@ -1,7 +1,6 @@
 package com.felipe.bocado
 
 import android.os.Bundle
-import android.os.CountDownTimer
 import android.text.SpannableString
 import android.text.style.ForegroundColorSpan
 import android.view.View
@@ -25,13 +24,16 @@ class RecetaActivity : AppCompatActivity() {
     private lateinit var recetario: Recetario
     private lateinit var despensa: Despensa
     private var porciones = 1
-    private val relojes = mutableMapOf<Int, CountDownTimer>()
+    private val botonesReloj = mutableMapOf<Int, MaterialButton>()
+    private val reloj = android.os.Handler(android.os.Looper.getMainLooper())
+    private val tic = object : Runnable { override fun run() { pintarRelojes(); reloj.postDelayed(this, 500) } }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_receta)
         recetario = Recetario.de(this)
         despensa = Despensa(this)
+        Temporizadores.cargar(this)
         receta = recetario.receta(intent.getStringExtra(EXTRA_ID) ?: "") ?: run { finish(); return }
         porciones = receta.porciones
 
@@ -67,9 +69,8 @@ class RecetaActivity : AppCompatActivity() {
                 .setInterpolator(android.view.animation.OvershootInterpolator(2.2f)).start()
         }
         findViewById<TextView>(R.id.rNombre).text = receta.nombre
+        pintarConsejos()
         findViewById<MaterialButton>(R.id.rModoCocina).setOnClickListener {
-            relojes.values.forEach { it.cancel() }
-            relojes.clear()
             startActivity(android.content.Intent(this, CocinaActivity::class.java)
                 .putExtra(CocinaActivity.EXTRA_ID, receta.id))
         }
@@ -86,9 +87,29 @@ class RecetaActivity : AppCompatActivity() {
         pintarPasos()
     }
 
-    override fun onDestroy() {
-        relojes.values.forEach { it.cancel() }
-        super.onDestroy()
+    override fun onResume() {
+        super.onResume()
+        reloj.post(tic)
+    }
+
+    override fun onPause() {
+        reloj.removeCallbacks(tic)
+        super.onPause()
+    }
+
+    private fun pintarConsejos() {
+        fun negrita(titulo: String, texto: String) = android.text.SpannableStringBuilder().apply {
+            append(titulo, android.text.style.StyleSpan(android.graphics.Typeface.BOLD), 0)
+            append("\n").append(texto)
+        }
+        val listo = findViewById<TextView>(R.id.rListo)
+        val tip = findViewById<TextView>(R.id.rTip)
+        listo.text = negrita("✅ Está listo cuando…", receta.listo)
+        tip.text = negrita("💡 Tip", receta.tip)
+        listo.visibility = if (receta.listo.isBlank()) View.GONE else View.VISIBLE
+        tip.visibility = if (receta.tip.isBlank()) View.GONE else View.VISIBLE
+        findViewById<View>(R.id.rConsejos).visibility =
+            if (receta.listo.isBlank() && receta.tip.isBlank()) View.GONE else View.VISIBLE
     }
 
     private fun factor() = porciones.toDouble() / receta.porciones
@@ -145,8 +166,8 @@ class RecetaActivity : AppCompatActivity() {
             val boton = v.findViewById<MaterialButton>(R.id.pasoTemporizador)
             paso.minutos?.let { min ->
                 boton.visibility = View.VISIBLE
-                boton.text = "Temporizador: ${formato(min * 60_000L)}"
-                boton.setOnClickListener { alternarReloj(i, min, boton) }
+                botonesReloj[i] = boton
+                boton.setOnClickListener { alternarReloj(i, min) }
             }
             cont.addView(v)
         }
@@ -177,24 +198,23 @@ class RecetaActivity : AppCompatActivity() {
         }
     }
 
-    private fun alternarReloj(i: Int, minutos: Int, boton: MaterialButton) {
-        relojes[i]?.let {
-            it.cancel()
-            relojes.remove(i)
-            boton.text = "Temporizador: ${formato(minutos * 60_000L)}"
-            return
-        }
-        val reloj = object : CountDownTimer(minutos * 60_000L, 500) {
-            override fun onTick(restante: Long) {
-                boton.text = "⏳ ${formato(restante)}  ·  toca para detener"
-            }
-            override fun onFinish() {
-                relojes.remove(i)
-                boton.text = "✅ ¡Listo! (paso ${i + 1})"
-                Alarma.avisar(this@RecetaActivity, receta.nombre, i + 1)
+    private fun pintarRelojes() {
+        botonesReloj.forEach { (i, boton) ->
+            val min = receta.pasos[i].minutos ?: return@forEach
+            val k = Temporizadores.clave(receta.id, i)
+            val r = Temporizadores.restante(k)
+            boton.text = when {
+                r != null -> "⏳ ${formato(r)}  ·  toca para detener"
+                Temporizadores.termino(k) -> "✅ ¡Listo! (paso ${i + 1}) · otra vez"
+                else -> "Temporizador: ${formato(min * 60_000L)}"
             }
         }
-        relojes[i] = reloj
-        reloj.start()
+    }
+
+    private fun alternarReloj(i: Int, minutos: Int) {
+        val k = Temporizadores.clave(receta.id, i)
+        if (Temporizadores.restante(k) != null) Temporizadores.detener(this, k)
+        else Temporizadores.iniciar(this, receta, i, minutos)
+        pintarRelojes()
     }
 }

@@ -138,13 +138,30 @@ class MainActivity : AppCompatActivity() {
                 val c = layoutInflater.inflate(R.layout.chip_ingrediente, chips, false) as Chip
                 c.text = ing.nombre
                 c.isChecked = ing.id in tengo
+                trazoOriginal = trazoOriginal ?: (c.chipStrokeColor to c.chipStrokeWidth)
                 c.setOnCheckedChangeListener { _, marcado ->
                     if (marcado) latido(c)
                     despensa.refri = if (marcado) despensa.refri + ing.id else despensa.refri - ing.id
+                    if (!marcado && ing.id in despensa.urgentes) despensa.urgentes = despensa.urgentes - ing.id
+                    pintarChip(ing)
                     actualizarResumenRefri()
+                }
+                // Mantener presionado: "urge usarlo" (se va a echar a perder)
+                c.setOnLongClickListener {
+                    val urge = ing.id in despensa.urgentes
+                    despensa.urgentes = if (urge) despensa.urgentes - ing.id else despensa.urgentes + ing.id
+                    if (!urge && !c.isChecked) c.isChecked = true
+                    pintarChip(ing)
+                    latido(c)
+                    c.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS)
+                    Toast.makeText(this, if (urge) "${ing.nombre}: ya no urge" else "🕒 ${ing.nombre}: urge usarlo. Sus recetas saldrán primero.",
+                        Toast.LENGTH_SHORT).show()
+                    actualizarResumenRefri()
+                    true
                 }
                 chips.addView(c)
                 chipsIngredientes[ing.id] = c
+                pintarChip(ing)
             }
             contenedor.addView(titulo)
             contenedor.addView(chips)
@@ -181,6 +198,7 @@ class MainActivity : AppCompatActivity() {
                 .setMessage("Se desmarcarán todos los ingredientes.")
                 .setPositiveButton("Vaciar") { _, _ ->
                     despensa.refri = emptySet()
+                    despensa.urgentes = emptySet()
                     chipsIngredientes.values.forEach { it.isChecked = false }
                     despensa.refri = emptySet()
                     actualizarResumenRefri()
@@ -189,6 +207,20 @@ class MainActivity : AppCompatActivity() {
                 .show()
         }
         actualizarResumenRefri()
+    }
+
+    private var trazoOriginal: Pair<android.content.res.ColorStateList?, Float>? = null
+
+    /** Los ingredientes que urgen llevan reloj y borde de color */
+    private fun pintarChip(ing: Ingrediente) {
+        val c = chipsIngredientes[ing.id] ?: return
+        val urge = ing.id in despensa.urgentes
+        c.text = if (urge) "🕒 ${ing.nombre}" else ing.nombre
+        c.contentDescription = if (urge) "${ing.nombre}, urge usarlo" else null
+        if (urge) {
+            c.chipStrokeColor = android.content.res.ColorStateList.valueOf(obtenerColor(com.google.android.material.R.attr.colorTertiary))
+            c.chipStrokeWidth = 2.5f * resources.displayMetrics.density
+        } else trazoOriginal?.let { (color, ancho) -> c.chipStrokeColor = color; c.chipStrokeWidth = ancho }
     }
 
     /** Pequeño rebote al marcar un ingrediente */
@@ -219,9 +251,12 @@ class MainActivity : AppCompatActivity() {
         val n = despensa.refri.size
         val basicos = despensa.basicos(recetario)
         val posibles = Cocina.clasificar(recetario.recetas, despensa.refri, basicos).count { it.faltan.isEmpty() }
+        val urgen = despensa.urgentes.mapNotNull { recetario.ingrediente(it)?.nombre }.sorted()
         secRefri.findViewById<TextView>(R.id.resumenRefri).text = when {
             n == 0 -> "Marca lo que tienes en tu refri y en tu alacena."
-            else -> "Tienes $n ingrediente${if (n == 1) "" else "s"} · Puedes preparar $posibles receta${if (posibles == 1) "" else "s"}"
+            else -> "Tienes $n ingrediente${if (n == 1) "" else "s"} · Puedes preparar $posibles receta${if (posibles == 1) "" else "s"}\n" +
+                if (urgen.isEmpty()) "¿Algo se va a echar a perder? Mantenlo presionado 🕒"
+                else "🕒 Urge usar: " + urgen.joinToString(", ")
         }
     }
 
@@ -251,8 +286,10 @@ class MainActivity : AppCompatActivity() {
         cabecera.findViewById<View>(R.id.cardDia).setOnClickListener { recetaDia?.let { abrirReceta(it) } }
         cabecera.findViewById<View>(R.id.diaOtra).setOnClickListener {
             // Al azar, pero de preferencia algo que ya puedas (o casi puedas) preparar
-            val res = Cocina.clasificar(recetario.recetas, despensa.refri, despensa.basicos(recetario))
-            val buenas = res.filter { it.faltan.isEmpty() }.ifEmpty { res.filter { it.faltan.size <= 1 } }.ifEmpty { res }
+            val res = Cocina.clasificar(recetario.recetas, despensa.refri, despensa.basicos(recetario), despensa.urgentes)
+            val posibles = res.filter { it.faltan.isEmpty() }.ifEmpty { res.filter { it.faltan.size <= 1 } }.ifEmpty { res }
+            // Si algo urge, sugiere primero recetas que lo usen
+            val buenas = posibles.filter { it.usaUrgentes.isNotEmpty() }.ifEmpty { posibles }
             recetaDia = buenas.map { it.receta }.filter { it != recetaDia }.randomOrNull() ?: recetaDia
             alAzar = true
             pintarRecetaDia(animar = true)
@@ -303,7 +340,7 @@ class MainActivity : AppCompatActivity() {
     private fun llenarRecetas(animar: Boolean = false) {
         val basicos = despensa.basicos(recetario)
         val lista = recetario.recetas.filter { (filtroRecetas == "todas" || it.categoria == filtroRecetas || (filtroRecetas == "rapidas" && it.minutos <= 15)) && coincide(it, busquedaRecetas) }
-        val res = Cocina.clasificar(lista, despensa.refri, basicos)
+        val res = Cocina.clasificar(lista, despensa.refri, basicos, despensa.urgentes)
         val filas = mutableListOf<Fila>()
         val puedo = res.filter { it.faltan.isEmpty() }
         val casi = res.filter { it.faltan.size == 1 }
@@ -335,7 +372,7 @@ class MainActivity : AppCompatActivity() {
     private fun llenarFavoritos() {
         val favs = despensa.favoritos
         val basicos = despensa.basicos(recetario)
-        val res = Cocina.clasificar(recetario.recetas.filter { it.id in favs }, despensa.refri, basicos)
+        val res = Cocina.clasificar(recetario.recetas.filter { it.id in favs }, despensa.refri, basicos, despensa.urgentes)
         adaptadorFavoritos.filas = res.map { Fila.Item(it) }
         adaptadorFavoritos.notifyDataSetChanged()
         val vacio = secFavoritos.findViewById<TextView>(R.id.vacio)
@@ -444,6 +481,14 @@ class MainActivity : AppCompatActivity() {
                         estado.text = "Te falta: " + faltan.take(4).joinToString(", ") +
                             if (faltan.size > 4) " y ${faltan.size - 4} más" else ""
                         estado.setTextColor(ContextCompat.getColor(this@MainActivity, R.color.falta))
+                    }
+                    val urge = f.resultado.usaUrgentes.mapNotNull { recetario.ingrediente(it)?.nombre }
+                    if (urge.isNotEmpty()) {
+                        val extra = "\n🕒 Usa: " + urge.joinToString(", ")
+                        val sp = android.text.SpannableString(estado.text.toString() + extra)
+                        sp.setSpan(android.text.style.ForegroundColorSpan(obtenerColor(com.google.android.material.R.attr.colorTertiary)),
+                            sp.length - extra.length, sp.length, 0)
+                        estado.text = sp
                     }
                     v
                 }
