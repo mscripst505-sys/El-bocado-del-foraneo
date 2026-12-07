@@ -17,7 +17,17 @@ tocar 'text="Marcar los básicos del foráneo"' && sleep 4 && foto 2_basicos
 tocar 'content-desc="Recetas"' || tocar 'text="Recetas"'
 sleep 2; foto 3_recetas
 tocar 'text="Ver receta"' && foto 4_receta
-adb shell input swipe 500 1600 500 400 400; sleep 2; foto 5_receta_abajo
+# Bajar hasta que aparezca el botón de modo cocina
+for i in 1 2 3 4 5 6; do
+  adb shell input touchscreen swipe 540 1700 540 700 600; sleep 2
+  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+  adb shell cat /sdcard/ui.xml | grep -q 'text="Modo cocina' && break
+done
+foto 5_receta_abajo
 tocar 'text="Modo cocina' && foto 6_modo_cocina
 tocar 'text="Siguiente"' && foto 7_modo_cocina_paso2
+adb shell input keyevent KEYCODE_BACK; sleep 1; adb shell input keyevent KEYCODE_BACK; sleep 1
+adb shell input keyevent KEYCODE_BACK; sleep 2
+tocar 'content-desc="Compras"' || tocar 'text="Compras"'
+foto 8_compras
 exit 0

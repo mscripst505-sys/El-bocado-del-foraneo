@@ -45,4 +45,22 @@ class CocinaTest {
         assertEquals("100 g", Cantidades.texto(50.0, "g", 2.0))
         assertEquals("⅓ taza", Cantidades.texto(0.33, "taza", 1.0))
     }
+
+    @Test
+    fun reconoceComprasComoIngredientes() {
+        val ings = listOf(
+            Ingrediente("jitomate", "Jitomate", "Verduras"),
+            Ingrediente("chile_serrano", "Chile serrano", "Verduras"),
+            Ingrediente("harina_maiz", "Harina de maíz (Maseca)", "Despensa"),
+            Ingrediente("harina", "Harina", "Despensa"),
+            Ingrediente("limon", "Limón", "Verduras")
+        )
+        assertEquals("jitomate", Cocina.ingredienteDeCompra("Jitomate (2 piezas)", ings))
+        assertEquals("jitomate", Cocina.ingredienteDeCompra("jitomates", ings))
+        assertEquals("chile_serrano", Cocina.ingredienteDeCompra("Chile serrano (3 piezas)", ings))
+        assertEquals("harina_maiz", Cocina.ingredienteDeCompra("Harina de maíz (1 taza)", ings))
+        assertEquals("harina", Cocina.ingredienteDeCompra("harina", ings))
+        assertEquals("limon", Cocina.ingredienteDeCompra("limones", ings))
+        assertEquals(null, Cocina.ingredienteDeCompra("Papel de baño", ings))
+    }
 }

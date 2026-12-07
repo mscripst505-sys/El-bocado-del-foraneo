@@ -229,7 +229,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun prepararRecetas() {
         val filtros = secRecetas.findViewById<ChipGroup>(R.id.filtros)
-        val opciones = linkedMapOf("todas" to "Todas") + Recetario.CATEGORIAS
+        val opciones = linkedMapOf("todas" to "Todas", "rapidas" to "⚡ Rápidas") + Recetario.CATEGORIAS
         opciones.forEach { (clave, nombre) ->
             val c = Chip(this, null, com.google.android.material.R.attr.chipStyle).apply {
                 text = nombre
@@ -302,7 +302,7 @@ class MainActivity : AppCompatActivity() {
 
     private fun llenarRecetas(animar: Boolean = false) {
         val basicos = despensa.basicos(recetario)
-        val lista = recetario.recetas.filter { (filtroRecetas == "todas" || it.categoria == filtroRecetas) && coincide(it, busquedaRecetas) }
+        val lista = recetario.recetas.filter { (filtroRecetas == "todas" || it.categoria == filtroRecetas || (filtroRecetas == "rapidas" && it.minutos <= 15)) && coincide(it, busquedaRecetas) }
         val res = Cocina.clasificar(lista, despensa.refri, basicos)
         val filas = mutableListOf<Fila>()
         val puedo = res.filter { it.faltan.isEmpty() }
@@ -315,7 +315,7 @@ class MainActivity : AppCompatActivity() {
         adaptadorRecetas.notifyDataSetChanged()
         val vacio = secRecetas.findViewById<TextView>(R.id.vacio)
         vacio.visibility = if (filas.isEmpty()) View.VISIBLE else View.GONE
-        vacio.text = if (busquedaRecetas.isNotEmpty()) "No encontré recetas con eso.\n\nPrueba con otra palabra o con un ingrediente." else "No hay recetas en esta categoría."
+        vacio.text = if (busquedaRecetas.isNotEmpty()) "No encontré recetas con eso.\n\nPrueba con otra palabra o con un ingrediente." else "No hay recetas aquí."
         if (::cabecera.isInitialized) pintarRecetaDia(animar = false)
         if (animar) secRecetas.findViewById<ListView>(R.id.lista).scheduleLayoutAnimation()
     }
@@ -358,8 +358,18 @@ class MainActivity : AppCompatActivity() {
         campo.setOnEditorActionListener { _, _, _ -> agregar(); true }
         secCompras.findViewById<ListView>(R.id.listaCompras).adapter = adaptadorCompras
         secCompras.findViewById<View>(R.id.btnBorrarComprados).setOnClickListener {
+            // Lo que ya compraste se quita de la lista y, si es un ingrediente conocido, se marca en tu refri
+            val comprados = despensa.compras.filter { it.hecho }
+            val ids = comprados.mapNotNull { Cocina.ingredienteDeCompra(it.texto, recetario.ingredientes) }.toSet()
+            val nuevos = ids - despensa.refri
             despensa.compras = despensa.compras.filter { !it.hecho }
-            llenarCompras()
+            if (nuevos.isNotEmpty()) {
+                despensa.refri = despensa.refri + nuevos
+                nuevos.forEach { chipsIngredientes[it]?.isChecked = true }
+                Toast.makeText(this, "Agregué a tu refri: " + nuevos.mapNotNull { recetario.ingrediente(it)?.nombre }.joinToString(", "),
+                    Toast.LENGTH_LONG).show()
+            }
+            refrescarTodo()
         }
     }
 

@@ -43,6 +43,7 @@ class RecetaActivity : AppCompatActivity() {
         barra.setNavigationOnClickListener { finish() }
         barra.inflateMenu(R.menu.receta)
         val estrella = barra.menu.findItem(R.id.m_favorito)
+        barra.menu.findItem(R.id.m_compartir).icon?.setTint(ContextCompat.getColor(this, android.R.color.white))
         fun pintarEstrella() {
             val fav = receta.id in despensa.favoritos
             estrella.setIcon(if (fav) R.drawable.ic_favorito else R.drawable.ic_favorito_borde)
@@ -50,7 +51,8 @@ class RecetaActivity : AppCompatActivity() {
             estrella.title = if (fav) "Quitar de favoritos" else "Agregar a favoritos"
         }
         pintarEstrella()
-        barra.setOnMenuItemClickListener {
+        barra.setOnMenuItemClickListener { item ->
+            if (item.itemId == R.id.m_compartir) { compartir(); return@setOnMenuItemClickListener true }
             val fav = receta.id in despensa.favoritos
             despensa.favoritos = if (fav) despensa.favoritos - receta.id else despensa.favoritos + receta.id
             pintarEstrella()
@@ -151,6 +153,29 @@ class RecetaActivity : AppCompatActivity() {
     }
 
     private fun formato(ms: Long) = Alarma.formato(ms)
+
+    /** Manda la receta como texto (WhatsApp, notas, etc.) con las porciones que elegiste */
+    private fun compartir() {
+        val t = buildString {
+            append("${receta.emoji} ${receta.nombre}\n")
+            append("⏱ ${receta.minutos} min · $porciones porci${if (porciones == 1) "ón" else "ones"}\n\n")
+            append("Ingredientes:\n")
+            receta.ingredientes.forEach { l ->
+                val ing = recetario.ingrediente(l.id) ?: return@forEach
+                append("• ${ing.nombre}: ${Cantidades.texto(l.cant, l.unidad, factor())}${if (l.opcional) " (opcional)" else ""}\n")
+            }
+            append("\nPreparación:\n")
+            receta.pasos.forEachIndexed { i, p -> append("${i + 1}. ${p.texto}\n") }
+            append("\nDe la app El bocado del foráneo 🍳")
+        }
+        try {
+            startActivity(android.content.Intent.createChooser(
+                android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/plain")
+                    .putExtra(android.content.Intent.EXTRA_TEXT, t), "Compartir receta"))
+        } catch (e: Exception) {
+            Toast.makeText(this, "No pude compartir la receta.", Toast.LENGTH_SHORT).show()
+        }
+    }
 
     private fun alternarReloj(i: Int, minutos: Int, boton: MaterialButton) {
         relojes[i]?.let {

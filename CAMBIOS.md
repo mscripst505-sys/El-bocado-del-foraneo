@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 1.2
+- Compartir receta como texto, filtro de recetas rápidas (15 min o menos) y lo comprado pasa a Mi refri.
+
 ## 1.1
 - 85 recetas (36 nuevas), ícono para cada platillo, receta del día y al azar, buscador de recetas por nombre o ingrediente, modo cocina paso a paso, botón de básicos del foráneo y animaciones.
 

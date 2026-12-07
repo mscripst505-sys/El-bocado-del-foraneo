@@ -2,6 +2,19 @@ package com.felipe.bocado
 
 /** Qué recetas puedes hacer con lo que tienes */
 object Cocina {
+    private fun normal(s: String) = java.text.Normalizer.normalize(s.lowercase().trim(), java.text.Normalizer.Form.NFD)
+        .replace(Regex("\\p{M}"), "")
+
+    /** "Jitomate (2 piezas)" o "jitomates" → id del ingrediente, si lo reconoce */
+    fun ingredienteDeCompra(texto: String, ingredientes: List<Ingrediente>): String? {
+        val t = normal(texto.substringBefore("("))
+        if (t.isEmpty()) return null
+        return ingredientes.filter { !it.basico }
+            .map { it to normal(it.nombre.substringBefore("(")) }
+            .filter { (_, n) -> t == n || t == n + "s" || t == n + "es" || t.startsWith("$n ") }
+            .maxByOrNull { it.second.length }?.first?.id
+    }
+
 
     /** Ingredientes obligatorios que te faltan (los opcionales y los básicos no cuentan) */
     fun faltantes(r: Receta, tengo: Set<String>, basicos: Set<String>): List<String> =

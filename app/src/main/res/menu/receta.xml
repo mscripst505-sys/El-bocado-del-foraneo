@@ -1,4 +1,5 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item android:id="@+id/m_favorito" android:icon="@drawable/ic_favorito_borde" android:title="Favorito" app:showAsAction="always" />
+    <item android:id="@+id/m_compartir" android:icon="@drawable/ic_compartir" android:title="Compartir receta" app:showAsAction="always" />
 </menu>

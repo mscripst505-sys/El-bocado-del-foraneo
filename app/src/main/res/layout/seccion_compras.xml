@@ -68,5 +68,5 @@
         android:layout_height="wrap_content"
         android:layout_gravity="end"
         android:layout_margin="8dp"
-        android:text="Quitar lo ya comprado" />
+        android:text="Ya lo compré: pasar a mi refri" />
 </LinearLayout>

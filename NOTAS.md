@@ -1,11 +1,10 @@
-## El bocado del foráneo 1.1
+## El bocado del foráneo 1.2
 
-¡Más recetas y una app más viva! 🌮
+Tres detalles para el día a día 🛒
 
-- **85 recetas** (antes 49): huevos divorciados, sopa de lentejas, frijoles charros, albóndigas en chipotle, sopes, enchiladas rojas, chiles rellenos, carlota de limón, champurrado y muchas más.
-- **Cada platillo tiene su ícono** en la lista y en la receta.
-- **Receta del día** arriba de las recetas, y el botón **Otra al azar** para cuando no sabes qué comer (te sugiere algo que ya puedes preparar).
-- **Buscador de recetas:** escribe un platillo o un ingrediente (por ejemplo "pollo").
-- **Modo cocina:** un paso a la vez en letra grande, con su temporizador. Cambia de paso con los botones o deslizando.
-- **Básicos del foráneo:** un botón en Mi refri que marca de golpe lo que casi siempre hay (huevo, tortillas, frijoles, arroz…).
-- Animaciones al marcar ingredientes, al cambiar de sección y al abrir recetas.
+- **Compartir receta:** botón arriba en cada receta para mandarla por WhatsApp o guardarla en tus notas, con las porciones que elegiste.
+- **Filtro ⚡ Rápidas:** recetas de 15 minutos o menos, para cuando tienes prisa.
+- **De la lista de compras a tu refri:** marca lo que compraste y toca «Ya lo compré: pasar a mi refri». Se quita de la lista y se marca solo en Mi refri.
+
+### También en 1.1 (por si te la saltaste)
+- 85 recetas, ícono para cada platillo, receta del día y «Otra al azar», buscador de recetas, modo cocina paso a paso y botón de básicos del foráneo.
