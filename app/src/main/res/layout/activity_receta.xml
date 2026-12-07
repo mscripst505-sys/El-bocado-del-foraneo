@@ -61,6 +61,16 @@
                 android:alpha="0.7"
                 android:textSize="14sp" />
 
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/rModoCocina"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:minHeight="56dp"
+                android:text="Empezar a cocinar (paso a paso)"
+                android:textSize="16sp"
+                app:icon="@drawable/ic_cocinar" />
+
             <com.google.android.material.card.MaterialCardView
                 style="@style/Widget.Material3.CardView.Filled"
                 android:layout_width="match_parent"
@@ -148,15 +158,6 @@
                 android:textSize="20sp"
                 android:textStyle="bold" />
 
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/rModoCocina"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:minHeight="56dp"
-                android:text="Modo cocina: paso a paso en grande"
-                android:textSize="16sp"
-                app:icon="@drawable/ic_cocinar" />
 
             <LinearLayout
                 android:id="@+id/rPasos"

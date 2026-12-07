@@ -1,4 +1,8 @@
-## El bocado del foráneo 1.2
+## El bocado del foráneo 1.2.1
+
+- El botón **Empezar a cocinar (paso a paso)** ahora está arriba en cada receta, para encontrarlo sin bajar.
+
+### Novedades de 1.2
 
 Tres detalles para el día a día 🛒
 

@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 1.2.1
+- El botón del modo cocina se movió arriba de la receta.
+
 ## 1.2
 - Compartir receta como texto, filtro de recetas rápidas (15 min o menos) y lo comprado pasa a Mi refri.
 
