@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/m_basicos" android:checkable="true" android:title="Siempre tengo sal, aceite y agua" />
+    <item android:id="@+id/m_actualizar" android:title="Buscar actualizaciones" />
+    <item android:id="@+id/m_acerca" android:title="Acerca de" />
+</menu>

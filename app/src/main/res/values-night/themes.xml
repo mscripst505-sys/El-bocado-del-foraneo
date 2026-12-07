@@ -1,0 +1,17 @@
+<resources>
+    <style name="Tema" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FFB596</item>
+        <item name="colorOnPrimary">#5C1A00</item>
+        <item name="colorPrimaryContainer">#842D00</item>
+        <item name="colorOnPrimaryContainer">#FFDBCC</item>
+        <item name="colorSecondary">#AED3A5</item>
+        <item name="colorOnSecondary">#173816</item>
+        <item name="colorSecondaryContainer">#265224</item>
+        <item name="colorOnSecondaryContainer">#C9EEC0</item>
+        <item name="colorTertiary">#EBC248</item>
+        <item name="colorTertiaryContainer">#685000</item>
+        <item name="android:colorBackground">#1A110E</item>
+        <item name="colorSurface">#1A110E</item>
+        <item name="android:statusBarColor">#1A110E</item>
+    </style>
+</resources>
